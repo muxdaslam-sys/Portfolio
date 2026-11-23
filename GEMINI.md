@@ -180,18 +180,27 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ### Active Tailored Resume Registry:
 * **Captarius (`Resume/Tailored/Captarius/`)**:
-  * Role Target: Software Engineer (.NET) / Full Stack Developer.
-  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (102,319 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
-  * Highlights: Clean Architecture, .NET 8, ASP.NET Core, Angular 19, SQL Server, Docker, Agile/Scrum, Microservices concepts, and VitalQ 66-test suite.
+  * Role Target: Software Engineer (.NET).
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (107,886 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Clean Architecture, .NET 8, ASP.NET Core, Angular 19, SQL Server, Docker, Agile/Scrum, 7 deep-dive VitalQ architectural bullets, JobNest ATS portal, 3 grounded Luminar training bullets, strictly 2-line summary, zero artificial competencies blocks.
 
 ---
 
 ## 6. Changelog & Synchronization History
 
-### 2026-11-23 — Captarius Tailored Resume & Single-Page Optical Balance Alignment
-* **Captarius Tailored Resume Created**: Established `Resume/Tailored/Captarius/` with dedicated HTML, ATS Markdown, and 1-page PDF (102,319 bytes, strictly 1 page, 0 dashes) tailored specifically for the Software Engineer (.NET) role at Luminar/Captarius (Kochi).
-* **Sole Featured Project (VitalQ Deep-Dive)**: Streamlined technical projects to exclusively feature VitalQ across 8 comprehensive architectural bullets covering SignalR WebSockets, Redis caching, 23 Filtered B-Trees (<0.5ms seeks), multi-stage Docker builds, CTAS clinical engine, zero-secret Azure Key Vault, Angular 19 Signals/mutex, 66 automated tests, Serilog, and Polly retry resiliency.
-* **Optical Page Balancing & Typography Calibration**: Solved bottom whitespace gaps by expanding Luminar Technolab experience to 5 enterprise bullets (adding xUnit testing and Agile Scrum) and Deccorlook to 5 bullets, calibrating margins (`5mm 10mm 4mm 10mm`) and typography (`8.85pt / 1.22`) to fill ~91-94% of printable page height without overflow.
-* **Strict 2-Line Summary Enforced (Rule 7)**: Calibrated executive professional summary to strictly 2 lines across Master (`332 chars`) and Captarius (`337 chars`) versions.
-* **Public PDF Byte Synchronization**: Synced master PDF to `assets/docs/Muhammed_Aslam_Resume.pdf` (102,505 bytes, strictly 1 page, 0 dashes, SHA-256 byte-synced with Master).
-* **Programmatic Dash & Page Verification**: Programmatically verified 0 em-dashes, 0 en-dashes, and exactly 1 page across all HTML, ATS Markdown, and PDF files.
+### 2026-11-23 — VitalQ Architectural Expansion, Natural Optical Balance & Master-Captarius Synchronization
+* **Natural Optical Balance via VitalQ & Skills Expansion**: Replaced the artificial competencies block with 7 deep-dive engineering bullets in VitalQ (SignalR, Clean Architecture & 23 Filtered B-Trees, Docker multi-stage CI/CD, CTAS wait-aging & MRN generator, Key Vault / Managed Identity / HIPAA idle lock, Angular 19 Signals & OnPush virtualization, 66 automated tests & Polly retry) and expanded the Technical Skills table to 6 comprehensive categories.
+* **Vertical Page Deficit Resolved Naturally**: The expanded layout fills ~90% of the page cleanly, eliminating bottom whitespace gaps while strictly remaining on 1 single page with zero overflow.
+* **Grounded Training Experience Preserved**: Luminar Technolab kept strictly to 3 realistic, interview-defensible training bullets (C# .NET Core Web API, Angular state handling, SQL Server schemas & Git) and Deccorlook to 4 commercial bullets. Both flagship production projects (VitalQ and JobNest) preserved in full.
+* **Captarius Tailored Resume Synchronized**: Updated `Resume/Tailored/Captarius/` with dedicated HTML, ATS Markdown, and 1-page PDF (107,886 bytes, strictly 1 page, 0 dashes, header title `SOFTWARE ENGINEER (.NET)`).
+* **Master ATS Markdown Synchronized**: Updated `Resume/Master/Muhammed_Aslam_Resume_ATS.md` with identical 7 VitalQ bullets, 5 JobNest bullets, 3 Luminar bullets, 4 Deccorlook bullets, and 0 dashes.
+* **Public PDF Byte Synchronization**: Synced master PDF (107,277 bytes, strictly 1 page, 0 dashes) to `assets/docs/Muhammed_Aslam_Resume.pdf` (SHA-256 byte-synced: `28cd47ff...`).
+* **Programmatic Verification**: Programmatically verified 0 em-dashes, 0 en-dashes, and exactly 1 page across all HTML, ATS Markdown, and PDF files.
+
+### 2026-11-23 — Core Architectural Competencies Grid & Optical Balance Realignment
+* **Core Architectural Competencies Section Integrated (Solution 2)**: Added dedicated architectural competencies section featuring Real-Time Concurrency (SignalR/Redis/RxJS), Enterprise Clean Architecture & SOLID, Relational Database Optimization (SQL Server 23 Filtered B-Trees), and Cloud Infrastructure & CI/CD across Master and Captarius tailored versions.
+* **Bottom Whitespace Gaps Solved**: Eliminating the empty bottom gap by expanding vertical layout density to row 1000/1123px (~90% page coverage) while maintaining strictly 1 single page.
+* **Preserved 2-Project Architecture & Grounded Training Experience**: Both flagship production projects (VitalQ and JobNest) preserved in full, with Luminar Technolab kept strictly to 3 realistic, interview-defensible training bullets and Deccorlook to 4 commercial bullets.
+* **Captarius Tailored Resume Synchronized**: Updated `Resume/Tailored/Captarius/` with dedicated HTML, ATS Markdown, and 1-page PDF (110,805 bytes, strictly 1 page, 0 dashes).
+* **Public PDF Byte Synchronization**: Synced master PDF to `assets/docs/Muhammed_Aslam_Resume.pdf` (111,256 bytes, strictly 1 page, 0 dashes, SHA-256 byte-synced with Master).
+* **Programmatic Verification**: Programmatically verified 0 em-dashes, 0 en-dashes, and exactly 1 page across all HTML, ATS Markdown, and PDF files.
