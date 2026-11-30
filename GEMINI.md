@@ -186,6 +186,9 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-11-30 — Master ATS Markdown Sync
+* **Synced ATS Markdown**: Updated `Resume/Master/Muhammed_Aslam_Resume_ATS.md` to match `Muhammed_Aslam_Resume.html` (`Live` link label and trimmed Technical Skills wording, 0 em/en dashes).
+
 ### 2026-11-30 — Resume Optical Balance: Vertical Breathing Room
 * **Balanced Page Fill**: Adjusted `@page` margins (`8.5mm / 7.5mm`), `body` typography (`8.9pt`, `line-height: 1.30`), `.section-title` spacing, `.skills-table td` padding (`2px 0`), and `li` spacing (`margin-bottom: 3px`) to eliminate bottom whitespace while keeping 100% of content unchanged.
 * **Verified Strict Constraints**: Compiled via headless Chrome to `116,975 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
