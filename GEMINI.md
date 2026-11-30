@@ -186,6 +186,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-11-30 — Master Resume Classic 2-Color ATS Edition & Breathable Spacing
+* **HR & ATS-Optimal Redesign**: Rebuilt `Resume/Master/Muhammed_Aslam_Resume.html` and `Muhammed_Aslam_Resume_ATS.md` with a classic Centered Executive Header, clean anchor links (`Portfolio`, `LinkedIn`, `GitHub`, `Live Demo`), strictly **2 colors** (Deep Charcoal `#111827` + Slate Blue `#0369a1`), and breathable `1.25` line spacing (`margin-bottom: 2.2px` on bullets).
+* **Full Technical Density Preserved**: Retained 100% of VitalQ `v1.0.0` (`103` tests, Bicep IaC, CodeQL/Trivy, Playwright E2E), JobNest, Luminar, and Deccorlook metrics across tighter, high-impact bullets.
+* **Verified Strict Constraints**: Compiled via headless Chrome to `117,757 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
+
 ### 2026-11-30 — Master Resume v2.0 Slate & Azure-Cyan ATS Redesign
 * **Modern Portfolio-Aligned Executive Layout**: Rebuilt `Resume/Master/Muhammed_Aslam_Resume.html` into a crisp single-column, 100% ATS-parseable v2.0 design featuring a Deep Slate (`#0f172a`) & Azure-Cyan (`#0284c7`) palette, 3px top accent bar, left-aligned executive header, left-accented section headers, colored native list markers, and clickable VitalQ Live Demo + GitHub links.
 * **Verified Strict Constraints**: Compiled via headless Chrome to `99,863 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
