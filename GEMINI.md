@@ -186,6 +186,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-11-30 — Resume Polish: Single-Line Technical Skills & "Live" Link
+* **Live Link Label**: Changed VitalQ project link label from `Live Demo` to `Live` in `Resume/Master/Muhammed_Aslam_Resume.html`.
+* **Single-Line Technical Skills**: Reduced `.skills-label` width from `165px` to `145px` and trimmed redundant wrapper words while preserving all skills and comma-separated ATS parsing so every skill row fits on 1 line.
+* **Verified Strict Constraints**: Compiled via headless Chrome to `117,333 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
+
 ### 2026-11-30 — Master Resume Classic 2-Color ATS Edition & Breathable Spacing
 * **HR & ATS-Optimal Redesign**: Rebuilt `Resume/Master/Muhammed_Aslam_Resume.html` and `Muhammed_Aslam_Resume_ATS.md` with a classic Centered Executive Header, clean anchor links (`Portfolio`, `LinkedIn`, `GitHub`, `Live Demo`), strictly **2 colors** (Deep Charcoal `#111827` + Slate Blue `#0369a1`), and breathable `1.25` line spacing (`margin-bottom: 2.2px` on bullets).
 * **Full Technical Density Preserved**: Retained 100% of VitalQ `v1.0.0` (`103` tests, Bicep IaC, CodeQL/Trivy, Playwright E2E), JobNest, Luminar, and Deccorlook metrics across tighter, high-impact bullets.
