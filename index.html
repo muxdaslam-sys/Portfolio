@@ -445,15 +445,15 @@
         </div>
 
         <div class="solid-card p-4 sm:p-6 text-center tilt-element">
-          <div class="text-2xl sm:text-4xl font-heading font-extrabold text-purple-400">95%</div>
-          <div class="text-xs sm:text-sm font-semibold text-slate-200 mt-1">Less Network Polling</div>
-          <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1">Event-driven WebSocket push</p>
+          <div class="text-2xl sm:text-4xl font-heading font-extrabold text-purple-400">103 / 103</div>
+          <div class="text-xs sm:text-sm font-semibold text-slate-200 mt-1">Automated Tests</div>
+          <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1">76 xUnit + 21 Jasmine + 6 E2E</p>
         </div>
 
         <div class="solid-card p-4 sm:p-6 text-center tilt-element">
           <div class="text-2xl sm:text-4xl font-heading font-extrabold text-amber-400">100%</div>
-          <div class="text-xs sm:text-sm font-semibold text-slate-200 mt-1">Automated Cloud CI/CD</div>
-          <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1">Docker to Azure Container Apps</p>
+          <div class="text-xs sm:text-sm font-semibold text-slate-200 mt-1">Zero-Downtime CI/CD</div>
+          <p class="text-[10px] sm:text-[11px] text-slate-500 mt-1">Azure Bicep &amp; Blue/Green Deploy</p>
         </div>
 
       </div>
@@ -492,11 +492,11 @@
               <span class="px-2.5 sm:px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/30 text-xs font-bold font-mono">
                 FLAGSHIP 01
               </span>
-              <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-medium border border-emerald-500/20">
-                Hospital OPD &amp; Real-Time Queue System
+              <span class="px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-300 text-xs font-bold border border-blue-500/30 font-mono">
+                v1.0.0 RELEASED
               </span>
-              <span class="px-2.5 py-0.5 rounded-md bg-cyan-500/10 text-cyan-300 text-xs font-medium border border-cyan-500/20 font-mono">
-                66/66 Tests Passing (100%)
+              <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-medium border border-emerald-500/20 font-mono">
+                103/103 Tests Passing (100%)
               </span>
             </div>
 
@@ -512,38 +512,36 @@
             <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>SignalR &amp; Distributed Redis Sync:</strong> Multi-channel groups (<code class="text-cyan-300">doctor</code>, <code class="text-cyan-300">nurse-station</code>, <code class="text-cyan-300">patient</code>, <code class="text-cyan-300">admin-dashboard</code>) with Redis backplane and dynamic JWT rotation for resilient reconnects, reducing polling by 95%.</span>
+                <span><strong>SignalR &amp; Distributed Redis Sync:</strong> Multi-channel groups (<code class="text-cyan-300">doctor</code>, <code class="text-cyan-300">nurse-station</code>, <code class="text-cyan-300">patient</code>, <code class="text-cyan-300">admin-dashboard</code>) with Redis backplane and dynamic JWT rotation, cutting polling by 95%.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>Full-Stack Automated Testing &amp; Stress Tests:</strong> 66 automated tests (53 .NET 8 xUnit + 13 Angular Jasmine | 100% pass rate). Concurrency stress-tested via a 30-worker parallel thread race with 0 collisions and a 100K-token SLA benchmark processed in &lt;500ms (~500,000+ evaluations/sec).</span>
+                <span><strong>103 Full-Stack &amp; E2E Automated Tests:</strong> 76 .NET 8 xUnit &amp; <code class="text-cyan-300">WebApplicationFactory</code> HTTP integration tests (200/401/403/429), 21 Angular Jasmine specs, and 6 Microsoft Playwright multi-role E2E browser journeys (100% pass) + 30-worker stress test.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>Azure Cloud Deployment &amp; CI/CD:</strong> Containerized via multi-stage Docker (.NET 8 Chiseled &amp; Nginx Alpine) deploying to Azure Container Apps with automated EF Core Azure SQL migrations, GitHub Actions CI/CD, and synthetic smoke test probes.</span>
+                <span><strong>Azure Bicep IaC &amp; Blue/Green CD:</strong> 7-module declarative Azure Bicep IaC, multi-stage Docker (<code class="text-cyan-300">.NET 8 Chiseled</code> &amp; <code class="text-cyan-300">Nginx Alpine</code>), zero-downtime blue/green Container Apps rollouts with auto-rollback guard, and idempotent EF Core Azure SQL migrations.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>Clinical Engine &amp; Anti-Starvation:</strong> Canadian Triage and Acuity Scale (CTAS Levels 1-5) evaluation with dynamic SLA wait-aging (+2 pts/min), a sequential collision-proof MRN generator scaling past 1M records, and a 3-strike absentee protocol with mandatory audit logs.</span>
+                <span><strong>DevSecOps &amp; Zero-Secret Security:</strong> GitHub CodeQL SAST, Gitleaks, Trivy CVE container scanning, Azure Key Vault Managed Identity, two-tier rate limiting (100/10 req/min), Nginx CSP/HSTS headers, and HIPAA 15m idle lock.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>Zero-Secret Security &amp; Distributed Tracing:</strong> Zero-secret Azure Key Vault integration with Managed Identity, Application Insights distributed tracing (W3C TraceContext), HIPAA 15-minute workstation auto-lock outside the Angular zone, client-IP rate limiting (10 req/min), and health probes (<code class="text-cyan-300">/health</code>, <code class="text-cyan-300">/health/live</code>).</span>
+                <span><strong>CTAS Clinical Engine &amp; 24/7 Monitoring:</strong> CTAS Levels 1-5 evaluation with SLA aging (+2 pts/min), collision-proof MRN scaling &gt;1M, App Insights distributed tracing, 4 Azure Monitor metric alerts, and 24/7 global ping tests.</span>
               </li>
             </ul>
 
-            <!-- Tech Badges -->
+            <!-- Curated High-Signal Tech Badges -->
             <div class="flex flex-wrap gap-1.5 sm:gap-2 pt-1">
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-cyan-300">.NET 8 Web API</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-purple-300">Angular 19 Standalone</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-cyan-300">.NET 8 &amp; EF Core</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-purple-300">Angular 19 Signals</span>
               <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-blue-300">Azure Container Apps</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-cyan-300">Docker (Chiseled)</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-cyan-300">Bicep IaC &amp; Docker</span>
               <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-emerald-300">SignalR &amp; Redis</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-blue-300">Azure SQL Database</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-purple-300">Azure Key Vault</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-pink-300">App Insights</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-emerald-300">xUnit &amp; Jasmine (66 Tests)</span>
-              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-cyan-300">GitHub Actions CI/CD</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-blue-300">Azure SQL Serverless</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-emerald-300">103 Tests (xUnit/Jasmine/E2E)</span>
+              <span class="px-2 sm:px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-[11px] sm:text-xs font-mono text-pink-300">CodeQL &amp; Trivy</span>
             </div>
 
             <!-- Actions -->
@@ -587,7 +585,7 @@
                 </div>
                 <div class="p-2.5 rounded-xl bg-slate-950 border border-slate-800 col-span-2 sm:col-span-1">
                   <span class="text-[9px] text-slate-400 block">Automated Tests</span>
-                  <span class="text-base sm:text-lg font-bold text-purple-400">66 Tests</span>
+                  <span class="text-base sm:text-lg font-bold text-purple-400">103 Tests</span>
                   <span class="text-[9px] text-slate-500 block mt-0.5">100% Pass Rate</span>
                 </div>
               </div>
@@ -607,30 +605,30 @@
                 <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
                   <div class="flex items-center gap-2 text-purple-300 font-semibold text-xs">
                     <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                    <span>RxJS Concurrency Mutex</span>
+                    <span>RxJS Mutex &amp; Two-Tier Rate Shield</span>
                   </div>
                   <p class="text-[11px] text-slate-400 leading-relaxed">
-                    Custom RxJS mutex locking token refresh pipelines to eliminate race conditions during high-volume parallel API calls.
+                    RxJS shareReplay mutex preventing 401 refresh races paired with native ASP.NET Core two-tier IP rate limiting (100 global / 10 login req/min).
                   </p>
                 </div>
 
                 <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
                   <div class="flex items-center gap-2 text-emerald-300 font-semibold text-xs">
-                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2H9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
-                    <span>CTAS Triage &amp; Clinical Aging</span>
+                    <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+                    <span>DevSecOps &amp; Azure Bicep IaC</span>
                   </div>
                   <p class="text-[11px] text-slate-400 leading-relaxed">
-                    Algorithmic acuity scoring (Levels 1-5) based on vitals, paired with UTC-normalized pacing to eliminate timezone drift.
+                    7-module Azure Bicep IaC, CodeQL SAST, Gitleaks, Trivy CVE scans, and zero-downtime Blue/Green rollouts with automated rollback guards.
                   </p>
                 </div>
 
                 <div class="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
                   <div class="flex items-center gap-2 text-cyan-300 font-semibold text-xs">
                     <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    <span>Full-Stack Testing &amp; Observability</span>
+                    <span>103 Tests &amp; Playwright E2E Gate</span>
                   </div>
                   <p class="text-[11px] text-slate-400 leading-relaxed">
-                    66 automated tests (53 xUnit + 13 Jasmine | 100% pass), 30-worker stress tests, Application Insights distributed tracing, and /health probes.
+                    76 xUnit/WebApplicationFactory integration tests, 21 Jasmine specs, 6 Playwright E2E journeys, 4 Azure Monitor alerts, and 24/7 ping probes.
                   </p>
                 </div>
               </div>
@@ -920,15 +918,15 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
         
         <div class="solid-card p-5 sm:p-6 space-y-3 tilt-element">
           <div class="w-10 h-10 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
           </div>
-          <h3 class="text-base sm:text-lg font-bold text-white font-heading">Event-Driven SignalR Wire</h3>
+          <h3 class="text-base sm:text-lg font-bold text-white font-heading">Event-Driven SignalR &amp; Redis</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Eliminates traditional HTTP polling loops. Dedicated WebSocket hubs broadcast chamber calls, emergency walk-ins, and token progress in &lt;15ms latency clinic-wide.
+            Eliminates HTTP polling loops. Dedicated WebSocket hubs with Redis scale-out backplane broadcast chamber calls and triage alerts in &lt;15ms across container replicas.
           </p>
         </div>
 
@@ -936,9 +934,9 @@
           <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
           </div>
-          <h3 class="text-base sm:text-lg font-bold text-white font-heading">RxJS Token Mutex Concurrency</h3>
+          <h3 class="text-base sm:text-lg font-bold text-white font-heading">RxJS Mutex &amp; Rate Shield</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Shields against token refresh race conditions when parallel requests encounter a 401 simultaneously. Queues requests until rotation completes safely.
+            Shields against 401 refresh race conditions via shareReplay mutexes, paired with native two-tier IP rate limiting (100 global / 10 login req/min) and ROWVERSION locks.
           </p>
         </div>
 
@@ -948,7 +946,17 @@
           </div>
           <h3 class="text-base sm:text-lg font-bold text-white font-heading">Sub-Millisecond Filtered Indexes</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Engineered 23 physical filtered B-Tree indexes on SQL Server for active queues, achieving &lt;0.5ms seeks with zero slow table scans on million-row tables.
+            Engineered 23 physical filtered B-Tree indexes on Azure SQL Serverless for active queues, achieving &lt;0.5ms seeks and idempotent zero-data-loss EF Core migrations.
+          </p>
+        </div>
+
+        <div class="solid-card p-5 sm:p-6 space-y-3 tilt-element">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-base sm:text-lg font-bold text-white font-heading">DevSecOps &amp; Blue/Green IaC</h3>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Declarative Azure Bicep IaC, CodeQL SAST, Trivy CVE scans, Playwright E2E stop-gates, and Blue/Green Container Apps rollouts with automated rollback guards.
           </p>
         </div>
 
@@ -1061,25 +1069,14 @@
           </p>
         </div>
 
-        <!-- 8. Entity Framework Core & LINQ -->
+        <!-- 8. Entity Framework Core & ADO.NET -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="database">
           <div class="flex items-center justify-between">
-            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Entity Framework Core &amp; LINQ</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/30 font-mono">Advanced</span>
+            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Entity Framework Core &amp; ADO.NET</h4>
+            <span class="text-xs px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/30 font-mono">High-Throughput</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            DbContext pooling, AsNoTracking read optimization, Code-First migrations, eager/lazy loading strategies, and compiled LINQ query execution.
-          </p>
-        </div>
-
-        <!-- 9. ADO.NET & Direct Query Tuning -->
-        <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="database">
-          <div class="flex items-center justify-between">
-            <h4 class="font-bold text-white font-heading text-sm sm:text-base">ADO.NET &amp; Direct Query Tuning</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-mono">High-Throughput</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Parameterized SQL command execution, SqlDataReader stream processing, connection pooling management, and sub-millisecond transactional data pipelines.
+            DbContext pooling, AsNoTracking reads, idempotent zero-data-loss Code-First migrations, compiled LINQ, and direct parameterized ADO.NET SQL execution.
           </p>
         </div>
 
@@ -1105,25 +1102,25 @@
           </p>
         </div>
 
-        <!-- 12. Azure Cloud & Containerization -->
+        <!-- 11. Azure Cloud, Bicep IaC & DevSecOps -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="realtime">
           <div class="flex items-center justify-between">
-            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Azure Cloud &amp; Containers</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/30 font-mono">Cloud &amp; DevOps</span>
+            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Azure Cloud, Bicep IaC &amp; DevSecOps</h4>
+            <span class="text-xs px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/30 font-mono">Cloud &amp; IaC</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Azure Container Apps (ACA), multi-stage Docker (.NET 8 Chiseled + Nginx Alpine), Serverless Azure SQL, Redis Cache, and GitHub Actions CI/CD with automated EF migrations &amp; synthetic smoke test probes.
+            7-module Azure Bicep IaC, Container Apps, multi-stage Docker, Blue/Green auto-rollback, CodeQL SAST, Trivy CVE scans, Key Vault, and Azure Monitor alerts.
           </p>
         </div>
 
-        <!-- 13. Automated Testing & API Tooling -->
+        <!-- 12. Automated Testing & E2E Quality -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="backend frontend realtime">
           <div class="flex items-center justify-between">
-            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Automated Testing &amp; Tooling</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-mono">66 Tests</span>
+            <h4 class="font-bold text-white font-heading text-sm sm:text-base">Automated Testing &amp; E2E Quality</h4>
+            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-mono">103 Tests</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Backend testing with .NET 8 xUnit, frontend unit testing with Jasmine &amp; headless Karma, Postman API contract testing, Git version control, and Visual Studio profiling.
+            .NET 8 xUnit &amp; WebApplicationFactory HTTP integration tests, Jasmine specs, Microsoft Playwright E2E clinical journeys, and Coverlet/Lcov coverage gates.
           </p>
         </div>
 
@@ -1421,7 +1418,7 @@
             <input type="checkbox" checked class="role-match-check mt-0.5 rounded accent-cyan-400">
             <div>
               <span class="text-white font-semibold block">ASP.NET Core Web API &amp; C# Architecture</span>
-              <span class="text-[11px] text-slate-400">Proven in VitalQ: Symmetrical services, 66 automated tests (xUnit/Jasmine), rate limiting, and 1:1 clean controller mapping.</span>
+              <span class="text-[11px] text-slate-400">Proven in VitalQ v1.0.0: Symmetrical services, 103 automated tests (xUnit/WebApplicationFactory/Jasmine/Playwright), and rate limiting.</span>
             </div>
           </label>
 
@@ -1452,8 +1449,8 @@
           <label class="flex items-start gap-2.5 p-2 rounded-lg bg-slate-900/80 border border-slate-800 hover:border-slate-700 cursor-pointer">
             <input type="checkbox" checked class="role-match-check mt-0.5 rounded accent-cyan-400">
             <div>
-              <span class="text-white font-semibold block">Automated Cloud CI/CD &amp; Azure Containers</span>
-              <span class="text-[11px] text-slate-400">Proven in VitalQ &amp; JobNest: Azure Container Apps with Docker CI/CD, EF Core Azure SQL migrations, and Azure App Service.</span>
+              <span class="text-white font-semibold block">Azure Bicep IaC, DevSecOps &amp; Blue/Green CI/CD</span>
+              <span class="text-[11px] text-slate-400">Proven in VitalQ v1.0.0 &amp; JobNest: Azure Bicep IaC, Container Apps Blue/Green rollouts, CodeQL/Trivy scans, and Playwright gates.</span>
             </div>
           </label>
         </div>

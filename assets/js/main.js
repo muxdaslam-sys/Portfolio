@@ -260,20 +260,19 @@ function initRecruiterTerminal() {
   * Preferred Locations   : Remote, Hybrid, or On-Site Relocation`,
 
     match: `<span class="text-cyan-400 font-bold">Candidate Compatibility Check:</span>
-  * .NET / C# Web APIs   : 100% Match (VitalQ 1:1 Architecture, 66 Full-Stack Automated Tests)
-  * Angular & Signals    : 100% Match (60fps OnPush change detection & Jasmine unit tests)
-  * Real-Time SignalR    : 100% Match (10,000+ concurrent WebSockets, 30-worker race 0 collisions)
-  * SQL Server Indexing  : 100% Match (23 Filtered B-Trees, <0.5ms seeks, startup pool priming)
-  * Azure & DevOps CI/CD : 100% Match (Azure Container Apps, Docker, Redis, Automated Migrations & Health Probes)`,
+  * .NET / C# Web APIs   : 100% Match (VitalQ v1.0.0 1:1 Architecture, 76 Backend xUnit/Integration Tests)
+  * Angular & Signals    : 100% Match (60fps OnPush, 21 Jasmine Unit Tests & 6 Playwright E2E Journeys)
+  * Real-Time SignalR    : 100% Match (10,000+ concurrent WebSockets, Redis backplane, 30-worker race 0 collisions)
+  * SQL Server Indexing  : 100% Match (23 Filtered B-Trees, <0.5ms seeks, idempotent EF Core migrations)
+  * Azure & DevSecOps    : 100% Match (Azure Bicep IaC, Container Apps, Blue/Green Rollback, CodeQL SAST & Trivy)`,
 
-    vitalq: `<span class="text-emerald-400 font-bold">VitalQ Architecture:</span>
-  * Cloud: Azure Container Apps (ACA), Serverless Azure SQL, Azure Key Vault, App Insights
-  * Containers: Multi-stage Docker (.NET 8 Chiseled + Nginx Alpine &lt;25MB)
-  * Distributed Cache: L1 Memory + L2 Redis (ca-vitalq-redis) + SignalR Backplane
-  * CI/CD: Automated GitHub Actions deploying with EF Core migrations & synthetic smoke tests
-  * Stack: Angular 19 (Signals & OnPush), .NET 8 Web API, SignalR, EF Core
-  * Testing: 66 Full-Stack Tests (53 xUnit + 13 Jasmine | 100% Pass Rate)
-  * Concurrency: 10,000+ simultaneous users; 30-worker stress test with 0 collisions
+    vitalq: `<span class="text-emerald-400 font-bold">VitalQ v1.0.0 Architecture (100% SDLC Complete):</span>
+  * Cloud & IaC: Azure Bicep (7 modules), Azure Container Apps (ACA), Serverless Azure SQL, Key Vault, App Insights
+  * Containers & CD: Multi-stage Docker (.NET 8 Chiseled + Nginx Alpine), Blue/Green revisions with auto-rollback
+  * DevSecOps Gates: GitHub CodeQL SAST, Gitleaks secret scanning, Aquasec Trivy CVE scanner, Coverlet coverage gate
+  * Distributed Cache: L1 Memory + L2 Redis (ca-vitalq-redis) + SignalR Backplane + 4 Azure Monitor Metric Alerts
+  * Stack: Angular 19 (Signals & OnPush), .NET 8 Web API, SignalR, EF Core 8 (Idempotent Migrations)
+  * Testing: 103 Automated Tests (76 Backend xUnit/WebApplicationFactory + 21 Jasmine + 6 Playwright E2E | 100% Pass)
   * Live URL: <a href="https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io" target="_blank" class="text-cyan-400 underline">ca-vitalq-web.azurecontainerapps.io</a>
   * Repo: <a href="https://github.com/muxdaslam-sys/VitalQ" target="_blank" class="text-cyan-400 underline">github.com/muxdaslam-sys/VitalQ</a>`,
 
@@ -290,11 +289,12 @@ function initRecruiterTerminal() {
   * Repo: <a href="https://github.com/muxdaslam-sys/CozaStore" target="_blank" class="text-cyan-400 underline">github.com/muxdaslam-sys/CozaStore</a>`,
 
     skills: `<span class="text-cyan-400 font-bold">Technical Skills:</span>
-  * Backend: C#, ASP.NET Core Web API, ASP.NET MVC 5, Entity Framework Core, ADO.NET, RESTful APIs, Swagger
-  * Frontend: Angular, TypeScript, RxJS, HTML5, CSS3, Tailwind CSS, Bootstrap 5
-  * Real-Time: SignalR WebSockets, Redis Distributed Sync, Event-Driven Architecture, RxJS Concurrency Mutex
-  * Database & NoSQL: Microsoft SQL Server, MongoDB, Filtered B-Tree Indexes, Stored Procedures, BSON, Aggregation Pipelines
-  * Cloud & DevOps: Azure Container Apps, Docker, Serverless Azure SQL, Redis Cache, GitHub Actions (CI/CD), xUnit, Jasmine, Postman, Git`,
+  * Backend: C#, ASP.NET Core Web API (.NET 8), ASP.NET MVC 5, EF Core 8, ADO.NET, RESTful APIs
+  * Frontend: Angular 19 (Signals & OnPush), TypeScript, RxJS Mutex, Tailwind CSS, Bootstrap 5
+  * Real-Time: SignalR WebSockets, Redis Distributed Sync, Event-Driven Architecture
+  * Database & NoSQL: Microsoft SQL Server, Azure SQL Serverless, Filtered B-Tree Indexes, MongoDB
+  * Cloud & DevSecOps: Azure Bicep (IaC), Container Apps, Docker, CodeQL SAST, Trivy, Gitleaks, Key Vault, App Insights
+  * Automated Testing: 103 Full-Stack Tests (xUnit, WebApplicationFactory, Jasmine, Playwright E2E)`,
 
     mongodb: `<span class="text-emerald-400 font-bold">MongoDB Persistence:</span>
   * Driver: C# MongoDB.Driver & BSON Object Serialization

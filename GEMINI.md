@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-11-23  
+> **Last Updated**: 2026-11-30  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -9,7 +9,7 @@
 > **Tailored Resumes Location**: `Resume/Tailored/` (Private, gitignored)  
 > **Public Downloadable Resume**: `assets/docs/Muhammed_Aslam_Resume.pdf` (Tracked in Git, SHA-256 byte-synced with Master)  
 > **Resume Constraints**: Strictly **1 Single Page** | Strictly **0 Em/En Dashes** (`—`, `–`) | Strictly **2-Line Summary** | Strictly **100% Truthful & Verifiable**  
-> **Flagship Project 1 (VitalQ)**: Live on Azure Container Apps (`ca-vitalq-web`), Serverless Azure SQL, Redis Cache, Azure Key Vault, App Insights | **66/66 Automated Tests (100% Pass Rate)**  
+> **Flagship Project 1 (VitalQ v1.0.0)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **103/103 Automated Tests (76 Backend + 21 Jasmine + 6 Playwright E2E)**  
 > **Flagship Project 2 (JobNest)**: Live on Microsoft Azure App Service, ASP.NET MVC 5, Entity Framework 6, Automated CI/CD  
 > **Flagship Project 3 (CozaStore)**: Full-Stack E-Commerce & Retail ERP, ASP.NET Web Forms, ADO.NET, MSBuild CI  
 
@@ -136,19 +136,17 @@ The portfolio at [`index.html`](file:///d:/Projects/Portfolio/index.html) is bui
 
 ## 4. Flagship Projects Architecture & Telemetry
 
-### Project 1: VitalQ (Hospital OPD Priority Queue & CTAS Triage Platform)
+### Project 1: VitalQ (v1.0.0 — Hospital OPD Priority Queue & CTAS Triage Platform)
 * **Stack**: Angular 19 (Signals & OnPush), .NET 8 Web API, SignalR, Entity Framework Core 8, Azure SQL Serverless, Azure Redis.
-* **Test Suite**: **66 Automated Tests (53 .NET 8 xUnit + 13 Angular Jasmine | 100% Pass Rate)**.
+* **Test Suite**: **103 Automated Tests (76 .NET 8 xUnit/WebApplicationFactory + 21 Angular Jasmine + 6 Microsoft Playwright E2E | 100% Pass Rate)**.
 * **Concurrency & Stress Testing**: 30-worker parallel thread race with 0 collisions; 100K-token SLA benchmark processed in <500ms (~500,000+ evaluations/sec).
-* **Cloud Infrastructure (Azure Container Apps)**:
-  * Resource Group: `rg-vitalq-prod-centralindia` (Central India / Pune).
-  * Environment: `cae-vitalq-prod` backed by Log Analytics (`log-vitalq-prod`).
-  * Backend API: `ca-vitalq-api` running on .NET 8 Chiseled runtime.
-  * Frontend SPA: `ca-vitalq-web` running on Nginx Alpine (<25MB) with reverse proxying and DNS resolution to `168.63.129.16`.
-  * Caching Engine: Internal Container App `ca-vitalq-redis` providing multi-tier L1 Memory + L2 Redis + L3 SQL caching, plus a SignalR scale-out backplane.
-  * Cloud Persistence: Serverless Azure SQL Database `sqldb-vitalq-prod` with 23 physical filtered B-Tree indexes delivering <0.5ms seeks.
-  * Cloud Security: Zero-Secret Managed Identity (`DefaultAzureCredential`) and Azure Key Vault (`kv-vitalq-prod`).
-  * Cloud Observability: Azure Application Insights (`appi-vitalq-prod`) with W3C TraceContext distributed tracing.
+* **Cloud Infrastructure & DevSecOps (Azure Container Apps + Bicep IaC)**:
+  * Declarative IaC: 7-module Azure Bicep orchestrator (`infra/main.bicep`) with automated CI validation (`bicep-ci`) and CD provisioning.
+  * Container Apps Environment: `cae-vitalq-prod` in `centralindia` (Pune) hosting `ca-vitalq-api` (.NET 8 Chiseled), `ca-vitalq-web` (Nginx Alpine with CSP/HSTS), and internal `ca-vitalq-redis`.
+  * Zero-Downtime CD: Blue/Green container revisions with automated health rollback guards and idempotent zero-data-loss EF Core migrations.
+  * DevSecOps Gates: GitHub CodeQL SAST, Gitleaks secret scanning, Aquasec Trivy CVE scanning, Coverlet/Lcov coverage scorecard.
+  * Security & Persistence: Serverless Azure SQL `sqldb-vitalq-prod` (23 filtered B-Tree indexes <0.5ms seeks), Zero-Secret Managed Identity (`DefaultAzureCredential`), Azure Key Vault (`kv-vitalq-prod`), two-tier IP rate limiting (`100/10 req/min`).
+  * Observability & Alerting: Azure Application Insights (`appi-vitalq-prod`), 4 Azure Monitor metric alert rules (`5xx`, API RAM/CPU, SQL CPU), and 24/7 global ping web tests.
 * **Live Production Endpoints**:
   * Web Client: `https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io`
   * API Service: `https://ca-vitalq-api.politeisland-88851c55.centralindia.azurecontainerapps.io`
@@ -187,6 +185,17 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-11-30 — VitalQ v1.0.0 Release Integration, 103 Automated Tests & Portfolio UI/UX Refinement
+* **VitalQ v1.0.0 Full Synchronization**: Updated Portfolio (`index.html`, `assets/js/main.js`) and Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`) to reflect the official `v1.0.0` release and 100% SDLC completeness across Phases 19-23.
+* **103-Test Suite Reflected Everywhere**: Updated test metrics from 66 to **103 Automated Tests (76 Backend xUnit/WebApplicationFactory + 21 Angular Jasmine + 6 Microsoft Playwright E2E | 100% Pass Rate)** across Bento Grid, VitalQ Flagship Card, Skills Matrix, Recruiter Modal, Terminal CLI, and Master Resume.
+* **DevSecOps, IaC & Alerting Highlighted**: Integrated Azure Bicep IaC (7 modules), Blue/Green auto-rollback CD, CodeQL SAST, Gitleaks, Trivy CVE scans, two-tier rate limiting (`100/10 req/min`), Azure Monitor 4-tier alerts, and 24/7 global ping tests.
+* **UI/UX Layout Improvements**:
+  * Consolidated the Skills Matrix from 13 cards (1 orphan card) into a **balanced 12-card (4x3) grid** by merging EF Core & ADO.NET into one high-impact card.
+  * Expanded the System Architecture section from 3 cards to a **4-column grid (`lg:grid-cols-4`)** adding `DevSecOps & Blue/Green IaC`.
+  * Curated VitalQ tech badges to 8 high-signal badges and upgraded Bento Impact Grid metrics.
+* **Master PDF Compilation & Sync**: Compiled Master PDF (`107,703 bytes`, strictly **1 page**, **0 dashes**) and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
+* **Tailwind CSS Rebuilt**: Minified `assets/css/tailwind.min.css` in 927ms and verified `assets/js/main.js` syntax (0 errors).
 
 ### 2026-11-23 — Maximum ATS SEO Optimization & Version-Family Keyword Pairing
 * **Hybrid ATS Keyword Pairing Across Master & Captarius**: Refactored language/framework keywords into hybrid pairs (`.NET 8 / .NET Core`, `ASP.NET Core Web API`, `Entity Framework Core (EF Core)`, `Angular (Signals & Standalone)`, `SignalR (WebSockets)`) ensuring 100% search hit rate across all automated ATS query variations (`.NET`, `.NET Core`, `ASP.NET Core`, `.NET 8`, `Angular`, `EF Core`).
