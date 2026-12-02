@@ -179,8 +179,8 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ### Active Tailored Resume Registry:
 * **Origent Technologies (`Resume/Tailored/Origent/`)**:
   * Role Target: `.NET MVC Developer`.
-  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,787 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
-  * Highlights: `ASP.NET MVC 5` (JobNest), `ASP.NET Web Forms` & `ADO.NET` (CozaStore), `.NET 8` & `103` tests (VitalQ), `Bootstrap`, `jQuery`, `AJAX`, `MS SQL Server`, `Azure App Service` & `Container Apps`, reverse-chronological experience (Deccorlook above Luminar), strictly 2-line summary.
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (116,888 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Master Resume structure preserved intact (**VitalQ v1.0.0** #1 + **JobNest** #2 + reverse-chronological experience), header title `.NET MVC DEVELOPER`, added `ASP.NET Web Forms`, `jQuery`, and `AJAX` to skills/JobNest, strictly 2-line summary.
 * **Captarius (`Resume/Tailored/Captarius/`)**:
   * Role Target: Software Engineer (.NET).
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (107,656 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -190,10 +190,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
-### 2026-12-02 — Origent Technologies Tailored Resume (.NET MVC Developer)
-* **New Tailored Resume (`Resume/Tailored/Origent/`)**: Created `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`, and compiled `Muhammed_Aslam_Resume.pdf` via headless Chrome specifically for Origent Technologies' `.NET MVC Developer` role (`careers@origent.in`).
-* **100% Verifiable Stack Alignment**: Prioritized **JobNest** (`ASP.NET MVC 5`, `EF 6`, `jQuery`, `Bootstrap`, `AJAX`, `Azure App Service`) and **CozaStore** (`ASP.NET Web Forms`, `ADO.NET`, `jQuery`, `Bootstrap`, `MS SQL Server`) alongside **VitalQ** (`v1.0.0`, `103` automated tests, `.NET 8`, `Angular 19`), while keeping reverse-chronological experience (`Deccorlook` above `Luminar Technolab`).
-* **Verified Strict Constraints**: `114,787 bytes`, strictly **1 single page**, **0 em/en dashes** across HTML, Markdown, and PDF, and strictly **2-line summary**.
+### 2026-12-02 — Origent Technologies Tailored Copy (.NET MVC Developer)
+* **Master Resume Untouched**: Kept `Resume/Master/` completely unchanged (`116,963 bytes`, `2026-12-01` baseline).
+* **Tweaked Tailored Copy (`Resume/Tailored/Origent/`)**: Created a tailored copy of the Master Resume preserving **VitalQ (v1.0.0)** as #1 flagship and **JobNest** as #2, updating the header title to `.NET MVC DEVELOPER` and adding verifiable stack keywords (`ASP.NET Web Forms` from CozaStore, `jQuery` and `AJAX` from JobNest/CozaStore) into the 2-line summary, Technical Skills, and JobNest tech line.
+* **Verified Strict Constraints**: Compiled PDF via headless Chrome to `116,888 bytes`, strictly **1 single page**, **0 em/en dashes** across HTML, Markdown, and PDF, and strictly **2-line summary**.
 
 ### 2026-12-01 — Reverse-Chronological Experience Order (Portfolio & Master Resume)
 * **Current Role Prioritized**: Moved `Web Developer` at `Deccorlook` (`May 2025 - Present`) to the top of Professional Experience above `.NET Full Stack Developer Intern` at `Luminar Technolab` (`Jan 2026 - Jun 2026`) in `index.html`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
