@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-11-30  
+> **Last Updated**: 2026-12-02  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -177,6 +177,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 5. **Git Safety**: Because `Resume/` is in `.gitignore`, tailored resumes remain safely local and unpushed to public GitHub.
 
 ### Active Tailored Resume Registry:
+* **Origent Technologies (`Resume/Tailored/Origent/`)**:
+  * Role Target: `.NET MVC Developer`.
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,787 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: `ASP.NET MVC 5` (JobNest), `ASP.NET Web Forms` & `ADO.NET` (CozaStore), `.NET 8` & `103` tests (VitalQ), `Bootstrap`, `jQuery`, `AJAX`, `MS SQL Server`, `Azure App Service` & `Container Apps`, reverse-chronological experience (Deccorlook above Luminar), strictly 2-line summary.
 * **Captarius (`Resume/Tailored/Captarius/`)**:
   * Role Target: Software Engineer (.NET).
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (107,656 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -185,6 +189,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-02 — Origent Technologies Tailored Resume (.NET MVC Developer)
+* **New Tailored Resume (`Resume/Tailored/Origent/`)**: Created `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`, and compiled `Muhammed_Aslam_Resume.pdf` via headless Chrome specifically for Origent Technologies' `.NET MVC Developer` role (`careers@origent.in`).
+* **100% Verifiable Stack Alignment**: Prioritized **JobNest** (`ASP.NET MVC 5`, `EF 6`, `jQuery`, `Bootstrap`, `AJAX`, `Azure App Service`) and **CozaStore** (`ASP.NET Web Forms`, `ADO.NET`, `jQuery`, `Bootstrap`, `MS SQL Server`) alongside **VitalQ** (`v1.0.0`, `103` automated tests, `.NET 8`, `Angular 19`), while keeping reverse-chronological experience (`Deccorlook` above `Luminar Technolab`).
+* **Verified Strict Constraints**: `114,787 bytes`, strictly **1 single page**, **0 em/en dashes** across HTML, Markdown, and PDF, and strictly **2-line summary**.
 
 ### 2026-12-01 — Reverse-Chronological Experience Order (Portfolio & Master Resume)
 * **Current Role Prioritized**: Moved `Web Developer` at `Deccorlook` (`May 2025 - Present`) to the top of Professional Experience above `.NET Full Stack Developer Intern` at `Luminar Technolab` (`Jan 2026 - Jun 2026`) in `index.html`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
