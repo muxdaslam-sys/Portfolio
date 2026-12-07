@@ -190,6 +190,9 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-07 — GitHub Profile README Sync (`muxdaslam-sys/muxdaslam-sys`)
+* **Profile Showcase Updated**: Updated `https://github.com/muxdaslam-sys/muxdaslam-sys/blob/main/README.md` (`589b974`) with **VitalQ v1.0.0** live Azure badge, `CloudInfra` (`Azure Container Apps | Bicep IaC | Docker | CodeQL & Trivy`), **103 Automated Tests**, and `docker` in the `skillicons.dev` dock.
+
 ### 2026-12-02 — Origent Technologies Tailored Copy (.NET MVC Developer)
 * **Master Resume Untouched**: Kept `Resume/Master/` completely unchanged (`116,963 bytes`, `2026-12-01` baseline).
 * **Tweaked Tailored Copy (`Resume/Tailored/Origent/`)**: Created a tailored copy of the Master Resume preserving **VitalQ (v1.0.0)** as #1 flagship and **JobNest** as #2, updating the header title to `.NET MVC DEVELOPER` and adding verifiable stack keywords (`ASP.NET Web Forms` from CozaStore, `jQuery` and `AJAX` from JobNest/CozaStore) into the 2-line summary, Technical Skills, and JobNest tech line.
