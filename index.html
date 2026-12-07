@@ -512,7 +512,7 @@
             <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>SignalR &amp; Distributed Redis Sync:</strong> Multi-channel groups (<code class="text-cyan-300">doctor</code>, <code class="text-cyan-300">nurse-station</code>, <code class="text-cyan-300">patient</code>, <code class="text-cyan-300">admin-dashboard</code>) with Redis backplane and dynamic JWT rotation, cutting polling by 95%.</span>
+                <span><strong>SignalR &amp; Distributed Redis Sync:</strong> Multi-channel groups (<code class="text-cyan-300">doctor</code>, <code class="text-cyan-300">nurse-station</code>, <code class="text-cyan-300">patient</code>, <code class="text-cyan-300">admin-dashboard</code>) with Redis backplane, leader-locked <code class="text-cyan-300">AgingWorker</code>, and dynamic JWT rotation, cutting polling by 95%.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
@@ -524,7 +524,7 @@
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span><strong>DevSecOps &amp; Zero-Secret Security:</strong> GitHub CodeQL SAST, Gitleaks, Trivy CVE container scanning, Azure Key Vault Managed Identity, two-tier rate limiting (100/10 req/min), Nginx CSP/HSTS headers, and HIPAA 15m idle lock.</span>
+                <span><strong>DevSecOps &amp; Zero-Secret Security:</strong> GitHub CodeQL SAST, Gitleaks, Trivy CVE scans, Azure Key Vault Managed Identity, two-tier rate limiting (100/10 req/min), Nginx CSP/HSTS headers, 403/404 guards, and HIPAA 15m idle lock.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>

@@ -301,10 +301,10 @@ function initRecruiterTerminal() {
   * Capabilities: Document collections, compound indexing, aggregation pipelines, and polyglot persistence alongside SQL Server.`,
 
     experience: `<span class="text-amber-400 font-bold">Experience History:</span>
-  1. .NET Full Stack Developer Intern at Luminar Technolab (Jan 2026 - Jun 2026)
-     - Engineered enterprise RESTful APIs, Angular OnPush components, and SQL optimization.
-  2. Web Developer at Deccorlook (May 2025 - Present)
+  1. Web Developer at Deccorlook (May 2025 - Present)
      - Responsive web architecture, warranty registration portals, inventory CRM, RESTful API integration, and Core Web Vitals.
+  2. .NET Full Stack Developer Intern at Luminar Technolab (Jan 2026 - Jun 2026)
+     - Engineered enterprise RESTful APIs, Angular OnPush components, and SQL optimization.
   3. BCA (Bachelor of Computer Applications) at Ilahia College of Arts & Science (2022 - 2025)`,
 
     resume: `<span class="text-green-400">Triggering resume download...</span> Check your browser downloads.`,

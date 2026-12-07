@@ -192,6 +192,7 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ### 2026-12-07 — VitalQ v1.1.0 Release Sync (105 Automated Tests)
 * **Ecosystem-Wide v1.1.0 Upgrade**: Updated Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `3a7ee42`) from `v1.0.0` (`103` tests) to **`v1.1.0`** (**105 Automated Tests**: 76 Backend xUnit + 23 Angular Jasmine + 6 Playwright E2E).
+* **Portfolio Copy & CLI Consistency**: Reordered Terminal CLI `experience` command in `assets/js/main.js` so `Deccorlook` (`May 2025 - Present`) appears first, and added `v1.1.0` highlights (Redis leader-locked `AgingWorker` and `403/404` guards) to `index.html`.
 * **Verified Strict Constraints**: Compiled Master PDF via headless Chrome to `116,967 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
 
 ### 2026-12-07 — GitHub Profile README Sync (`muxdaslam-sys/muxdaslam-sys`)
