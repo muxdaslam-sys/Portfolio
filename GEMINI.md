@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-12-02  
+> **Last Updated**: 2026-12-07  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -9,7 +9,7 @@
 > **Tailored Resumes Location**: `Resume/Tailored/` (Private, gitignored)  
 > **Public Downloadable Resume**: `assets/docs/Muhammed_Aslam_Resume.pdf` (Tracked in Git, SHA-256 byte-synced with Master)  
 > **Resume Constraints**: Strictly **1 Single Page** | Strictly **0 Em/En Dashes** (`—`, `–`) | Strictly **2-Line Summary** | Strictly **100% Truthful & Verifiable**  
-> **Flagship Project 1 (VitalQ v1.0.0)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **103/103 Automated Tests (76 Backend + 21 Jasmine + 6 Playwright E2E)**  
+> **Flagship Project 1 (VitalQ v1.1.0)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **105/105 Automated Tests (76 Backend + 23 Jasmine + 6 Playwright E2E)**  
 > **Flagship Project 2 (JobNest)**: Live on Microsoft Azure App Service, ASP.NET MVC 5, Entity Framework 6, Automated CI/CD  
 > **Flagship Project 3 (CozaStore)**: Full-Stack E-Commerce & Retail ERP, ASP.NET Web Forms, ADO.NET, MSBuild CI  
 
@@ -189,6 +189,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-07 — VitalQ v1.1.0 Release Sync (105 Automated Tests)
+* **Ecosystem-Wide v1.1.0 Upgrade**: Updated Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `3a7ee42`) from `v1.0.0` (`103` tests) to **`v1.1.0`** (**105 Automated Tests**: 76 Backend xUnit + 23 Angular Jasmine + 6 Playwright E2E).
+* **Verified Strict Constraints**: Compiled Master PDF via headless Chrome to `116,967 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**, and byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
 
 ### 2026-12-07 — GitHub Profile README Sync (`muxdaslam-sys/muxdaslam-sys`)
 * **Profile Showcase Updated**: Updated `https://github.com/muxdaslam-sys/muxdaslam-sys/blob/main/README.md` (`589b974`) with **VitalQ v1.0.0** live Azure badge, `CloudInfra` (`Azure Container Apps | Bicep IaC | Docker | CodeQL & Trivy`), **103 Automated Tests**, and `docker` in the `skillicons.dev` dock.
