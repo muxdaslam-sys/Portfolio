@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-12-07  
+> **Last Updated**: 2026-12-11  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -100,7 +100,7 @@ The portfolio at [`index.html`](file:///d:/Projects/Portfolio/index.html) is bui
 ### Rule 2: Absolute Truthfulness & Codebase Verifiability (Zero Fake Claims)
 * **100% Truth Policy**: Every metric, technology, architecture pattern, test count, and responsibility listed in the resume, ATS documents, or portfolio must be **100% genuine, factual, and directly verifiable in the source code**.
 * **Zero fake statistics, zero inflated titles, and zero imaginary libraries**.
-* Every technical bullet point must be something Muhammed Aslam can defend, explain, and prove in high-level engineering interviews using the actual repositories (`VitalQ`, `JobNest`, `CozaStore`, `Luminar`, `Deccorlook`).
+* Every technical bullet point must be something Muhammed Aslam can defend, explain, and prove in high-level engineering interviews using the actual repositories (`VitalQ`, `JobNest`, `CozaStore`, `Deccorlook`).
 
 ### Rule 3: Zero Em/En Dash Policy (`—`, `–`)
 * To guarantee 100% ATS parser compatibility and prevent rendering corruption across different platforms, **NO em dashes (`—`) or en dashes (`–`) are allowed anywhere in the resume or ATS documents**.
@@ -189,6 +189,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-11 — Experience Cleanup & Senior-Level Deccorlook Rewrite (.NET Core + Angular)
+* **Removed Luminar, CRM & Warranty**: Removed `Luminar Technolab` internship, `CRM`, and `warranty` references across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
+* **Upgraded Deccorlook (`May 2025 - Present`)**: Rewrote Deccorlook into 4 direct action-verb engineering bullets covering ASP.NET Core Web API, C#, Angular, and SQL Server inventory management (transactional stock adjustments, concurrency checks, composite indexes, `.AsNoTracking()` projections, server-side pagination, DTO/interceptor contracts, role-gated endpoints, and Core Web Vitals +35% engagement).
+* **Optical Rebalance & Verification**: Adjusted resume spacing (`@page` `10mm/9mm`, `body` `9.1pt`, `line-height` `1.34`, `li` `8.8pt`), compiled PDF via headless Chrome (`114,486 bytes`, **1 single page**, **0 em/en dashes**), verified `SHA-256` byte sync to `assets/docs/Muhammed_Aslam_Resume.pdf`, and validated `node --check assets/js/main.js`.
 
 ### 2026-12-07 — VitalQ v1.1.0 Release Sync (105 Automated Tests)
 * **Ecosystem-Wide v1.1.0 Upgrade**: Updated Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `3a7ee42`) from `v1.0.0` (`103` tests) to **`v1.1.0`** (**105 Automated Tests**: 76 Backend xUnit + 23 Angular Jasmine + 6 Playwright E2E).
