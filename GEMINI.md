@@ -177,6 +177,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 5. **Git Safety**: Because `Resume/` is in `.gitignore`, tailored resumes remain safely local and unpushed to public GitHub.
 
 ### Active Tailored Resume Registry:
+* **SOTI (`Resume/Tailored/SOTI/`)**:
+  * Role Target: `Software Developer 2` (`R10318` - Kochi, India).
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,948 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Tweaked copy of the `2026-12-15` Master Resume preserving **VitalQ v1.1.0** (`109` tests) #1, **JobNest** #2, and **Deccorlook** (`May 2025 - Present`); header title `SOFTWARE DEVELOPER (.NET & ANGULAR)`; aligned 2-line summary & skills with `C# .NET`, `Angular`, `HTML5/CSS3/JavaScript`, `OOP`, `Data Structures & Algorithms`, `Agile / Scrum`, and `Continuous Delivery (CI/CD)`.
 * **Origent Technologies (`Resume/Tailored/Origent/`)**:
   * Role Target: `.NET MVC Developer`.
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (116,888 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -189,6 +193,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-15 — SOTI Software Developer 2 (`R10318`) Tailored Copy
+* **Master Resume Untouched**: Preserved `Resume/Master/` (`114,525 bytes`, `2026-12-15` baseline) unchanged.
+* **Created Tailored Copy (`Resume/Tailored/SOTI/`)**: Generated `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`, and compiled `Muhammed_Aslam_Resume.pdf` via headless Chrome (`114,948 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**) for SOTI Kochi `Software Developer 2 (R10318)`.
+* **Targeted Keyword Alignment**: Set header title to `SOFTWARE DEVELOPER (.NET & ANGULAR)` and surfaced `OOP`, `Data Structures & Algorithms`, `HTML5/CSS3/JavaScript`, `Agile / Scrum`, and `Continuous Delivery (CI/CD)` while keeping **VitalQ v1.1.0** (`109` tests), **JobNest**, and **Deccorlook** intact.
 
 ### 2026-12-15 — Skills Generalization Polish (Indexing & Microservices Basics)
 * **Master Resume & ATS Cleanup**: Updated Technical Skills in `Resume/Master/Muhammed_Aslam_Resume.html` and `Muhammed_Aslam_Resume_ATS.md`: changed `23 Filtered B-Tree Indexes` to `Filtered & Composite Indexes`, and clarified `Microservices` as `Microservices (Basic)` (preserving VitalQ's `23 Filtered B-Tree indexes` inside project details).
