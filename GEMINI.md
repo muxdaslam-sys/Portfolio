@@ -177,6 +177,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 5. **Git Safety**: Because `Resume/` is in `.gitignore`, tailored resumes remain safely local and unpushed to public GitHub.
 
 ### Active Tailored Resume Registry:
+* **Qis Software / Quadra (`Resume/Tailored/QisSoftware/`)**:
+  * Role Target: `Software Developer - .NET` (`1-2 Years`, Kochi, Kerala).
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,287 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Tweaked copy of the `2026-12-15` Master Resume preserving **VitalQ v1.1.0** (`109` tests) #1, **JobNest** #2, and **Deccorlook** (`May 2025 - Present`); header title `SOFTWARE DEVELOPER (.NET)`; aligned 2-line summary & skills with `.NET Framework`, `ASP.NET MVC 5`, `ASP.NET Core Web API`, `Entity Framework 6` & `EF Core`, `SQL Server`, `Bootstrap 5`, `Angular`, `RESTful APIs`, `Agile`, and `Git`.
 * **SOTI (`Resume/Tailored/SOTI/`)**:
   * Role Target: `Software Developer 2` (`R10318` - Kochi, India).
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,948 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -193,6 +197,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-16 — Qis Software (Quadra) Software Developer (.NET) Tailored Copy
+* **Master Resume Untouched**: Preserved `Resume/Master/` (`114,525 bytes`, `2026-12-15` baseline) unchanged.
+* **Created Tailored Copy (`Resume/Tailored/QisSoftware/`)**: Generated `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`, and compiled `Muhammed_Aslam_Resume.pdf` via headless Chrome (`114,287 bytes`, strictly **1 single page**, **0 em/en dashes**, strictly **2-line summary**) for Qis Software Pvt Ltd (Quadra) `Software Developer - .NET` (`1-2 Years`, Kochi).
 
 ### 2026-12-15 — SOTI Software Developer 2 (`R10318`) Tailored Copy
 * **Master Resume Untouched**: Preserved `Resume/Master/` (`114,525 bytes`, `2026-12-15` baseline) unchanged.
