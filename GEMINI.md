@@ -46,6 +46,7 @@
 | **Interview Master Guide** | [`Resume/Master/VitalQ_Complete_Interview_Master_Guide.html`](file:///d:/Projects/Portfolio/Resume/Master/VitalQ_Complete_Interview_Master_Guide.html) | Comprehensive technical deep dive and interview preparation guide for the VitalQ architecture. |
 | **Tailored Resumes** | [`Resume/Tailored/`](file:///d:/Projects/Portfolio/Resume/Tailored/) | Directory for company-specific, keyword-tailored resume variations. Strictly gitignored. |
 | **Public Resume Download** | [`assets/docs/Muhammed_Aslam_Resume.pdf`](file:///d:/Projects/Portfolio/assets/docs/Muhammed_Aslam_Resume.pdf) | Git-tracked public downloadable PDF linked to portfolio download buttons. |
+| **Email Templates** | [`EMAIL_TEMPLATES.md`](file:///d:/Projects/Portfolio/EMAIL_TEMPLATES.md) | Reusable 10/10 simple-language Master job application email template, 4-5 day follow-up template, and pre-send checklist. |
 
 ---
 
@@ -177,6 +178,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 5. **Git Safety**: Because `Resume/` is in `.gitignore`, tailored resumes remain safely local and unpushed to public GitHub.
 
 ### Active Tailored Resume Registry:
+* **Lumel (`Resume/Tailored/Lumel/`)**:
+  * Role Target: `Backend Developer - C#/.NET / Node.js` (`2-4 Years`, Remote India / Chennai).
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,224 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Tweaked copy of the `2026-12-30` Master Resume preserving **VitalQ v1.7.0** (`148` tests, `k6` stress benchmark) #1, **JobNest** #2, and **Deccorlook** (`.NET Developer`, `May 2025 - Present`); header title `BACKEND DEVELOPER (C# / .NET)`; 2-line backend-focused summary; moved `Databases & Storage` and `Architecture & Security` (with `OOP, Data Structures`) above `Frontend & Real-Time`; prioritized backend API and SQL schema bullets first in VitalQ and JobNest.
 * **Qis Software / Quadra (`Resume/Tailored/QisSoftware/`)**:
   * Role Target: `Software Developer - .NET` (`1-2 Years`, Kochi, Kerala).
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,287 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -196,7 +201,60 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ---
 
+## 5B. Master Job Application Email Template (Reusable - 10/10 Simple Version)
+
+> Simple, respectful, high-reply structure (~85 words, 6-second mobile scan, zero jargon, 0 em/en dashes):
+> 1. **Clear Subject Line** (`Role (Stack) - Years, Location | Name`).
+> 2. **Polite, direct opening** (`Dear Hiring Team,` + why you're applying + exact stack match).
+> 3. **2 plain-English proof bullets** (Deccorlook work + VitalQ live app with real numbers).
+> 4. **Simple, direct call CTA** (specific time window + direct phone number).
+> 5. **Clean signature** (clickable links when sent via Gmail `--md`).
+
+**Subject:** `[Role Title] ([Core Stack]) - 1.5+ Yrs, [Location] | Muhammed Aslam`
+
+```text
+Dear Hiring Team,
+
+I'm applying for the [Role Title] role at [Company Name]. My hands-on skills match what you need: [Matched Stack].
+
+Here is a quick look at my work:
+- .NET Developer at Deccorlook (1.5+ yrs): Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
+- VitalQ (live project): Built and deployed a real-time .NET 8 & Angular 19 app on Azure (148 automated tests, 1,983.8 RPS, 0% server errors).
+
+My resume is attached. If you'd like to talk, feel free to call me directly at +91 9061651957 today or tomorrow - or reply with a time that works for you.
+
+Best regards,
+Muhammed Aslam
++91 9061651957 | muxd.aslam@gmail.com
+Portfolio | GitHub | LinkedIn
+```
+*(In Gmail `--md` drafts, link: `VitalQ` -> `https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io`, `Portfolio` -> `https://muxdaslam-sys.github.io/Portfolio/`, `GitHub` -> `https://github.com/muxdaslam-sys`, `LinkedIn` -> `https://linkedin.com/in/muxd-aslam`.)*
+
+**Follow-Up Template (Send 4-5 business days later):**
+```text
+Dear [Hiring Team / Name],
+
+I'm quickly following up on my application for the [Role Title] role at [Company Name]. I'm still very interested and happy to join a quick 10-minute call anytime.
+
+Feel free to call me at +91 9061651957 or reply with a good time.
+
+Best regards,
+Muhammed Aslam
+```
+
+---
+
 ## 6. Changelog & Synchronization History
+
+### 2026-12-30 — Master Job Application Email Template & Quadra Career Review
+* **Master Email Templates Published (`EMAIL_TEMPLATES.md`)**: Extracted reusable 10/10 simple-language Master application email template, 4-5 day follow-up template, hyperlinks, and pre-send checklist into `EMAIL_TEMPLATES.md` (0 em/en dashes) and tracked in Git.
+* **Master Email Template Saved (`GEMINI.md` Section 5B)**: Built a research-backed, 6-second-scannable cold application template (~85-95 words) with high-signal subject line, 2 proof bullets (Deccorlook + VitalQ live metrics), direct call CTA, and short follow-up template (0 em/en dashes).
+* **Quadra (`https://quadra.in/career/`) Verified**: Found exact match `Software Developer` (`1-2 years`, Kochi, `.NET Core / ASP.NET Core`, `Angular v8+`, `ASP.NET MVC`, `MS SQL Server`, `Entity Framework`, apply to `hr@quadra.in`).
+* **Lumel Application Submitted**: Tailored resume (`Resume/Tailored/Lumel/Muhammed_Aslam_Resume.pdf`) uploaded and application submitted on `https://lumel.keka.com/careers/success/147795`.
+
+### 2026-12-30 — Lumel Backend Developer (C# / .NET) Tailored Copy
+* **Tailored Resume Created (`Resume/Tailored/Lumel/`)**: Created `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`, and compiled `Muhammed_Aslam_Resume.pdf` via headless Chrome (`114,224 bytes`, **1 single page**, **0 em/en dashes**).
+* **Key Tweaks**: Header title set to `BACKEND DEVELOPER (C# / .NET)`, strictly 2-line backend-focused summary, added `OOP, Data Structures` to Architecture & Security, reordered skills and project bullets to lead with C#/.NET 8 RESTful APIs, EF Core, and SQL Server.
 
 ### 2026-12-30 — Deccorlook Role Title Update (`.NET Developer`)
 * **Experience Title Alignment**: Updated `Deccorlook` (`May 2025 - Present`) role title from `Software Developer` to **`.NET Developer`** across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.

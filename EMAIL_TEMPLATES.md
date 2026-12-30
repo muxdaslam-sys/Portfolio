@@ -1,0 +1,68 @@
+# Master Job Application Email Templates
+
+Simple, polite, high-reply email templates (~85 words, 6-second mobile scan, 0 em/en dashes) ready to copy, paste, and customize for any .NET / Full Stack / Backend application.
+
+---
+
+## 1. Master Job Application Email (Cold / Direct HR)
+
+**Subject:** `[Role Title] ([Core Stack]) - 1.5+ Yrs, [Location] | Muhammed Aslam`
+
+```text
+Dear Hiring Team,
+
+I'm applying for the [Role Title] role at [Company Name]. My hands-on skills match what you need: [Matched Stack].
+
+Here is a quick look at my work:
+- .NET Developer at Deccorlook (1.5+ yrs): Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
+- VitalQ (live project): Built and deployed a real-time .NET 8 & Angular 19 app on Azure (148 automated tests, 1,983.8 RPS, 0% server errors).
+
+My resume is attached. If you'd like to talk, feel free to call me directly at +91 9061651957 today or tomorrow - or reply with a time that works for you.
+
+Best regards,
+Muhammed Aslam
++91 9061651957 | muxd.aslam@gmail.com
+Portfolio | GitHub | LinkedIn
+```
+
+### Hyperlinks (for Gmail Rich Text / Markdown `--md`)
+- **VitalQ:** https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io
+- **Portfolio:** https://muxdaslam-sys.github.io/Portfolio/
+- **GitHub:** https://github.com/muxdaslam-sys
+- **LinkedIn:** https://linkedin.com/in/muxd-aslam
+
+---
+
+## 2. Follow-Up Email (Send 4-5 Business Days Later)
+
+Reply directly in the **same email thread** so the recruiter sees your original resume and message right below it.
+
+```text
+Dear [Hiring Team / Name],
+
+I'm quickly following up on my application for the [Role Title] role at [Company Name]. I'm still very interested and happy to join a quick 10-minute call anytime.
+
+Feel free to call me at +91 9061651957 or reply with a good time.
+
+Best regards,
+Muhammed Aslam
+```
+
+---
+
+## 3. Quick Customization Checklist Before Sending
+
+- [ ] Replace `[Role Title]`, `[Company Name]`, `[Location]`, and `[Matched Stack]` with exact keywords from the job post.
+- [ ] Tailor the `Deccorlook` bullet to highlight the closest matching work (Backend APIs, Angular UI, SQL Server, or MVC).
+- [ ] Attach the matching 1-page PDF resume (never forget the attachment).
+- [ ] Double-check the recipient email address and hyperlink `VitalQ`, `Portfolio`, `GitHub`, and `LinkedIn`.
+- [ ] Set a reminder to send the **Follow-Up Email** after 4-5 business days if there is no reply.
+
+---
+
+## 4. Why This Structure Works
+
+1. **Clear Subject Line:** Answers HR's 4 filter questions (`Role + Stack + Experience + Location`) before opening.
+2. **Short & Simple:** ~85 words fits on one phone screen with zero filler.
+3. **Real Proof Over Claims:** Shows verifiable work (`Deccorlook` + live `VitalQ` metrics) instead of generic adjectives.
+4. **Effortless Call CTA:** Gives a direct phone number and a simple time window (`today or tomorrow`).
