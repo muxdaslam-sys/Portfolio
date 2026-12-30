@@ -242,7 +242,7 @@ function initRecruiterTerminal() {
   const commands = {
     help: `Available commands:
   * <span class="text-cyan-400">help</span>         : Display this command index
-  * <span class="text-cyan-400">notice</span>       : Check official notice period & availability
+  * <span class="text-cyan-400">status</span>       : Check availability &amp; work preferences
   * <span class="text-cyan-400">match</span>        : Verify candidate match against requirements
   * <span class="text-cyan-400">vitalq</span>       : Deep dive into VitalQ (.NET 8 + Angular 19 + Azure Container Apps)
   * <span class="text-cyan-400">jobnest</span>      : JobNest ATS Architecture & Azure deployment
@@ -254,10 +254,10 @@ function initRecruiterTerminal() {
   * <span class="text-cyan-400">contact</span>      : Phone, email, WhatsApp, and social channels
   * <span class="text-cyan-400">clear</span>        : Clear terminal display`,
 
-    notice: `<span class="text-emerald-400 font-bold">Candidate Availability Status:</span>
-  * Current Notice Period : 30 Days (Serving / Negotiable for early release)
+    status: `<span class="text-emerald-400 font-bold">Candidate Availability Status:</span>
+  * Availability         : Open to full-time Software Engineer / .NET Full Stack roles
   * Work Authorization   : Authorized for immediate employment
-  * Preferred Locations   : Remote, Hybrid, or On-Site Relocation`,
+  * Preferred Locations  : Remote, Hybrid, or On-Site Relocation`,
 
     match: `<span class="text-cyan-400 font-bold">Candidate Compatibility Check:</span>
   * .NET / C# Web APIs   : 100% Match (VitalQ v1.7.0 1:1 Architecture, 102 Backend xUnit & SQL 2022 Integration Tests)
@@ -397,7 +397,7 @@ function initCommandPalette() {
     { title: "View Technical Skills", cat: "Skills", action: () => scrollToSection('skills') },
     { title: "Work Experience & History", cat: "Experience", action: () => scrollToSection('experience') },
     { title: "Download PDF Resume", cat: "Resume", action: () => downloadResume() },
-    { title: "Why Hire Me (30d Notice)", cat: "Recruiter", action: () => openRecruiterPitchModal() },
+    { title: "Why Hire Me (Quick Pitch)", cat: "Recruiter", action: () => openRecruiterPitchModal() },
     { title: "Send Email (muxd.aslam@gmail.com)", cat: "Contact", action: () => window.location.href = 'mailto:muxd.aslam@gmail.com' },
     { title: "Open Terminal CLI", cat: "Tools", action: () => toggleTerminal() },
     { title: "GitHub Profile (muxdaslam-sys)", cat: "Link", action: () => window.open('https://github.com/muxdaslam-sys', '_blank') },

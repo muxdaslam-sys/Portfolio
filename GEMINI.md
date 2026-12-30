@@ -198,6 +198,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-30 — Remove 30-Day Notice Period Mentions
+* **Notice Period Cleanup**: Removed all `30 Days Notice` / `30d Notice` / `Notice Period` references across `index.html`, `assets/js/main.js` (replaced `notice` CLI command with `status` and updated Command Palette label), and `muxdaslam-sys/muxdaslam-sys` `README.md`, replacing them with neutral `Open to Roles` / `Open to Full-Time` availability wording.
+* **Verification**: Verified `node --check assets/js/main.js` and scanned all active files (`0` remaining notice-period matches).
+
 ### 2026-12-30 — VitalQ v1.7.0 Sync (148 Tests, k6 Stress, SQL 2022) & Deccorlook Title Update
 * **Ecosystem-Wide VitalQ `v1.7.0` Upgrade**: Synced Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `4e933c3`) from `v1.1.1` (`111` tests) to **`v1.7.0`**: **148 Automated Tests** (`102` Backend xUnit + real SQL Server 2022 integration + `39` Angular Jasmine + `7` Playwright E2E), **`k6` Load/Spike/Stress/SignalR benchmarks** (`500` peak VUs, `1,983.8` RPS, `1.95ms` p95, `0%` `5xx` across `267,608` requests), and IDOR / single-device session hardening.
 * **Role Title Alignment**: Updated `Deccorlook` (`May 2025 - Present`) title from `Web Developer` to **`Software Engineer`** across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
