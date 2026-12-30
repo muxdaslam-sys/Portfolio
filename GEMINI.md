@@ -198,6 +198,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-30 — VitalQ Resume Bullet Reorder for Higher First-Glance Impact
+* **Reordered VitalQ Bullets**: Moved the `148` automated tests + `k6` stress benchmark (`500` VUs, `1,983.8` RPS, `1.95ms` p95, `0%` `5xx`) bullet from #6 up to #3 in `Resume/Master/Muhammed_Aslam_Resume.html` and `Muhammed_Aslam_Resume_ATS.md`, followed by Bicep IaC/CD (#4), DevSecOps/IDOR (#5), and CTAS clinical engine (#6).
+* **PDF Compiled & Synced**: Compiled via headless Chrome (`114,884 bytes`, **1 single page**, **0 em/en dashes**) and SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
+
 ### 2026-12-30 — Remove 30-Day Notice Period Mentions
 * **Notice Period Cleanup**: Removed all `30 Days Notice` / `30d Notice` / `Notice Period` references across `index.html`, `assets/js/main.js` (replaced `notice` CLI command with `status` and updated Command Palette label), and `muxdaslam-sys/muxdaslam-sys` `README.md`, replacing them with neutral `Open to Roles` / `Open to Full-Time` availability wording.
 * **Verification**: Verified `node --check assets/js/main.js` and scanned all active files (`0` remaining notice-period matches).
