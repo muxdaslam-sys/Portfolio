@@ -301,7 +301,7 @@ function initRecruiterTerminal() {
   * Capabilities: Document collections, compound indexing, aggregation pipelines, and polyglot persistence alongside SQL Server.`,
 
     experience: `<span class="text-amber-400 font-bold">Experience History:</span>
-  1. Software Engineer at Deccorlook (May 2025 - Present)
+  1. Software Developer at Deccorlook (May 2025 - Present)
      - Architected inventory management (.NET Core, Angular, SQL Server) with transactional stock checks, composite indexes, and role-gated APIs.
      - Modernized corporate web apps with lazy loading, asset optimization, and Core Web Vitals (+35% engagement).
   2. BCA (Bachelor of Computer Applications) at Ilahia College of Arts & Science (2022 - 2025)`,
@@ -324,7 +324,7 @@ function initRecruiterTerminal() {
         <span class="text-cyan-400 font-mono">aslam@portfolio:~$</span> 
         <span class="text-white font-medium">${cmd}</span>
       </div>
-      <div class="text-slate-300 text-xs leading-relaxed pl-3 border-l border-slate-700/60">${res}</div>
+      <div class="text-slate-300 text-xs leading-relaxed pl-3 border-l border-slate-700/60 whitespace-pre-wrap">${res}</div>
     `;
     terminalOutput.appendChild(entry);
     terminalOutput.scrollTop = terminalOutput.scrollHeight;

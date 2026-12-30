@@ -198,6 +198,16 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-30 — Portfolio UI/UX Fixes & Deccorlook Role Title (`Software Developer`)
+* **Portfolio UI/UX Polish (`index.html`, `assets/css/style.css`, `assets/js/main.js`)**:
+  * Fixed Hero CTA button wrapping with `sm:flex-wrap` + `whitespace-nowrap` so every CTA stays single-line on desktop.
+  * Repositioned mobile portrait `Angular & TypeScript` badge (`top-2 left-2 sm:top-auto sm:-bottom-4 sm:-left-4`) so it no longer overlaps `.NET Full Stack Developer` on 390px screens.
+  * Added `whitespace-pre-wrap` to Terminal CLI output container in `assets/js/main.js` so `help`, `status`, `vitalq`, etc. render cleanly line-by-line.
+  * Widened Skills filter tab header (`max-w-4xl`) with clean flex-wrap so all 5 tabs sit on 1 centered row on desktop and stay visible on mobile; added `whitespace-nowrap shrink-0` to skill card badges (`High-Throughput`, `Cloud & IaC`, `148 Tests`).
+  * Removed broken orphan `100% { transform: scaleY(1.2); } }` CSS fragment in `assets/css/style.css`, switched non-existent `h-18`/`top-18` to `h-16`/`top-16`, and rebuilt `assets/css/tailwind.min.css`.
+* **Experience Role Title Update**: Changed `Deccorlook` (`May 2025 - Present`) title from `Software Engineer` to **`Software Developer`** across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
+* **PDF Compiled & Verified**: Recompiled Master PDF via headless Chrome (`114,887 bytes`, **1 single page**, **0 em/en dashes**), SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`, and validated `node --check assets/js/main.js`.
+
 ### 2026-12-30 — Portfolio Hero CTA & JobNest Bullet Prioritization
 * **Hero Resume CTA (`index.html`)**: Added a direct `Download Resume` button in the Hero Primary CTAs alongside `Explore 3 Flagship Projects` and `Why Hire Me`.
 * **JobNest Bullet Reorder (`index.html`)**: Prioritized `Cloud CI/CD Workflow` (GitHub Actions + Azure App Service) to Bullet #2 directly below `Interactive Recruiter ATS`.

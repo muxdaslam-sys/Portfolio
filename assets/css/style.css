@@ -288,8 +288,6 @@ input[type=range] {
   touch-action: manipulation;
 }
 
-100% { transform: scaleY(1.2); }
-}
 
 /* Mobile Drawer Animation */
 #mobileMenuDrawer {

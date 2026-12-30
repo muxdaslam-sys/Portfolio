@@ -41,7 +41,7 @@
        NAVIGATION BAR
        ========================================================================= -->
   <header class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
       
       <!-- Brand Logo -->
       <a href="#hero" class="flex items-center gap-2.5 sm:gap-3 group">
@@ -100,7 +100,7 @@
     </div>
 
     <!-- Mobile Slide-Down Navigation Drawer -->
-    <div id="mobileMenuDrawer" class="hidden menu-closed md:hidden fixed inset-x-0 top-18 bg-slate-950 border-b border-slate-800 shadow-2xl p-6 space-y-5 z-40">
+    <div id="mobileMenuDrawer" class="hidden menu-closed md:hidden fixed inset-x-0 top-16 bg-slate-950 border-b border-slate-800 shadow-2xl p-6 space-y-5 z-40">
       <nav class="flex flex-col space-y-4 text-base font-medium text-slate-300">
         <a href="#projects" class="mobile-nav-link hover:text-cyan-400 transition-colors flex items-center justify-between">
           <span>Featured Projects</span>
@@ -174,24 +174,24 @@
           </p>
 
           <!-- Primary CTAs -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+          <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3 pt-2">
             
-            <a href="#projects" class="inline-flex items-center justify-center gap-2 px-5 sm:px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-black font-bold text-xs sm:text-sm shadow-xl shadow-cyan-500/25 transition-all hover:scale-105 active:scale-95 text-center">
+            <a href="#projects" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 hover:from-cyan-400 hover:to-purple-500 text-black font-bold text-xs sm:text-sm shadow-xl shadow-cyan-500/25 transition-all hover:scale-105 active:scale-95 text-center whitespace-nowrap">
               <span>Explore 3 Flagship Projects</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
 
-            <button onclick="openRecruiterPitchModal()" class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-semibold transition-all hover:border-amber-500/50 hover:text-amber-300 text-center">
-              <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <button onclick="openRecruiterPitchModal()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-semibold transition-all hover:border-amber-500/50 hover:text-amber-300 text-center whitespace-nowrap">
+              <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
               <span>Why Hire Me</span>
             </button>
 
-            <button onclick="downloadResume()" class="inline-flex items-center justify-center gap-2 px-4 sm:px-5 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-semibold transition-all hover:border-cyan-500/40 hover:text-cyan-400 text-center">
-              <svg class="w-4 h-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <button onclick="downloadResume()" class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-200 text-xs sm:text-sm font-semibold transition-all hover:border-cyan-500/40 hover:text-cyan-400 text-center whitespace-nowrap">
+              <svg class="w-4 h-4 text-cyan-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
               <span>Download Resume</span>
             </button>
 
-            <button onclick="toggleTerminal()" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-400 hover:text-cyan-400 text-xs sm:text-sm font-mono transition-all">
+            <button onclick="toggleTerminal()" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl solid-card hover:bg-slate-800/80 text-slate-400 hover:text-cyan-400 text-xs sm:text-sm font-mono transition-all whitespace-nowrap">
               <span>&gt;_ Terminal</span>
             </button>
 
@@ -257,7 +257,7 @@
               </div>
             </div>
 
-            <div class="absolute bottom-2 left-2 sm:-bottom-4 sm:-left-4 floating-chip-delayed z-20">
+            <div class="absolute top-2 left-2 sm:top-auto sm:-bottom-4 sm:-left-4 floating-chip-delayed z-20">
               <div class="px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-slate-900/95 border border-purple-500/40 shadow-xl flex items-center gap-1.5 sm:gap-2">
                 <svg class="w-3.5 h-3.5 text-purple-400" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 5.5l1.5 13.5L12 22l8.5-3L22 5.5 12 2zm0 2.8l6.3 2.2-1 9-5.3 1.9-5.3-1.9-1-9L12 4.8zm-1.2 3.6L7.5 16h2.2l.7-2h3.2l.7 2h2.2L13.2 8.4h-2.4zm1.2 2.6l1.1 3.2h-2.2l1.1-3.2z"/></svg>
                 <span class="text-[11px] sm:text-xs font-bold text-purple-300 font-mono">Angular &amp; TypeScript</span>
@@ -975,16 +975,16 @@
   <section id="skills" class="py-16 sm:py-24 relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 sm:space-y-12">
       
-      <div class="text-center max-w-2xl mx-auto space-y-3">
+      <div class="text-center max-w-4xl mx-auto space-y-3">
         <h2 class="text-2xl sm:text-4xl font-heading font-bold text-white">
           Technical <span class="gradient-text-cyan">Core Competencies</span>
         </h2>
-        <p class="text-slate-400 text-xs sm:text-sm">
+        <p class="text-slate-400 text-xs sm:text-sm max-w-2xl mx-auto">
           Hands-on expertise across backend Web APIs, modern frontend architectures, real-time communication, and relational databases.
         </p>
 
-        <!-- Category Filter Tabs (Swipeable on Mobile) -->
-        <div class="flex items-center gap-2 pt-3 overflow-x-auto no-scrollbar py-2 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap sm:justify-center">
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 pt-3">
           <button class="skill-tab active-tab shrink-0 px-3.5 py-2 sm:py-1.5 rounded-lg text-xs font-semibold bg-cyan-500 text-black border border-cyan-400 transition-all" data-filter="all">All Disciplines</button>
           <button class="skill-tab shrink-0 px-3.5 py-2 sm:py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-400 border border-slate-800 hover:text-white transition-all" data-filter="backend">Backend &amp; .NET</button>
           <button class="skill-tab shrink-0 px-3.5 py-2 sm:py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-slate-400 border border-slate-800 hover:text-white transition-all" data-filter="frontend">Frontend &amp; Signals</button>
@@ -1075,9 +1075,9 @@
 
         <!-- 8. Entity Framework Core & ADO.NET -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="database">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-2">
             <h4 class="font-bold text-white font-heading text-sm sm:text-base">Entity Framework Core &amp; ADO.NET</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/30 font-mono">High-Throughput</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-purple-500/10 text-purple-400 border border-purple-500/30 font-mono whitespace-nowrap shrink-0">High-Throughput</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
             DbContext pooling, AsNoTracking reads, idempotent zero-data-loss Code-First migrations, compiled LINQ, and direct parameterized ADO.NET SQL execution.
@@ -1108,9 +1108,9 @@
 
         <!-- 11. Azure Cloud, Bicep IaC & DevSecOps -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="realtime">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-2">
             <h4 class="font-bold text-white font-heading text-sm sm:text-base">Azure Cloud, Bicep IaC &amp; DevSecOps</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/30 font-mono">Cloud &amp; IaC</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/30 font-mono whitespace-nowrap shrink-0">Cloud &amp; IaC</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
             Modular Azure Bicep IaC, Container Apps, multi-stage Docker, Blue/Green auto-rollback, CodeQL SAST, Trivy CVE scans, Key Vault, and Azure Monitor alerts.
@@ -1119,9 +1119,9 @@
 
         <!-- 12. Automated Testing & E2E Quality -->
         <div class="skill-card solid-card p-4 sm:p-5 space-y-2" data-category="backend frontend realtime">
-          <div class="flex items-center justify-between">
+          <div class="flex items-center justify-between gap-2">
             <h4 class="font-bold text-white font-heading text-sm sm:text-base">Automated Testing &amp; E2E Quality</h4>
-            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-mono">148 Tests</span>
+            <span class="text-xs px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 font-mono whitespace-nowrap shrink-0">148 Tests</span>
           </div>
           <p class="text-xs text-slate-400 leading-relaxed">
             .NET 8 xUnit, WebApplicationFactory &amp; real SQL Server 2022 integration tests, Jasmine specs, Microsoft Playwright E2E journeys, k6 load/stress suites, and Coverlet/Lcov coverage gates.
@@ -1160,7 +1160,7 @@
           <div class="solid-card p-5 sm:p-6 space-y-2.5 sm:space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div>
-                <h3 class="text-base sm:text-lg font-bold text-white font-heading">Software Engineer</h3>
+                <h3 class="text-base sm:text-lg font-bold text-white font-heading">Software Developer</h3>
                 <p class="text-purple-400 text-xs sm:text-sm font-medium">Deccorlook</p>
               </div>
               <span class="px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/30 text-xs font-mono">
