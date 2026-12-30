@@ -184,8 +184,8 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
   * Highlights: Tweaked copy of the `2026-12-30` Master Resume preserving **VitalQ v1.7.0** (`148` tests, `k6` stress benchmark) #1, **JobNest** #2, and **Deccorlook** (`.NET Developer`, `May 2025 - Present`); header title `BACKEND DEVELOPER (C# / .NET)`; 2-line backend-focused summary; moved `Databases & Storage` and `Architecture & Security` (with `OOP, Data Structures`) above `Frontend & Real-Time`; prioritized backend API and SQL schema bullets first in VitalQ and JobNest.
 * **Qis Software / Quadra (`Resume/Tailored/QisSoftware/`)**:
   * Role Target: `Software Developer - .NET` (`1-2 Years`, Kochi, Kerala).
-  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,287 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
-  * Highlights: Tweaked copy of the `2026-12-15` Master Resume preserving **VitalQ v1.1.0** (`109` tests) #1, **JobNest** #2, and **Deccorlook** (`May 2025 - Present`); header title `SOFTWARE DEVELOPER (.NET)`; aligned 2-line summary & skills with `.NET Framework`, `ASP.NET MVC 5`, `ASP.NET Core Web API`, `Entity Framework 6` & `EF Core`, `SQL Server`, `Bootstrap 5`, `Angular`, `RESTful APIs`, `Agile`, and `Git`.
+  * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,483 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
+  * Highlights: Refreshed on `2026-12-30` to **VitalQ v1.7.0** (`148` tests, `k6` stress benchmark) #1, **JobNest** #2, and **Deccorlook** (`.NET Developer`, `May 2025 - Present`); header title `SOFTWARE DEVELOPER (.NET)`; aligned 2-line summary & skills with `.NET Framework`, `ASP.NET MVC 5`, `ASP.NET Core Web API`, `Entity Framework 6` & `EF Core`, `SQL Server`, `Bootstrap 5`, `Angular`, `RESTful APIs`, `Agile`, and `Git`.
 * **SOTI (`Resume/Tailored/SOTI/`)**:
   * Role Target: `Software Developer 2` (`R10318` - Kochi, India).
   * Files: `Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume.pdf` (114,948 bytes, 1 page, 0 dashes), `Muhammed_Aslam_Resume_ATS.md`.
@@ -247,6 +247,7 @@ Muhammed Aslam
 ## 6. Changelog & Synchronization History
 
 ### 2026-12-30 — Master Job Application Email Template & Quadra Career Review
+* **Quadra Gmail Draft Created (`r8824608753162129258`)**: Refreshed `Resume/Tailored/QisSoftware/` (`114,483 bytes`, **1 page**, **0 dashes**, VitalQ `v1.7.0` / `148` tests + `.NET Developer`), and saved a Markdown-formatted Gmail draft to `hr@quadra.in` with clickable links and the PDF attached.
 * **Master Email Templates Published (`EMAIL_TEMPLATES.md`)**: Extracted reusable 10/10 simple-language Master application email template, 4-5 day follow-up template, hyperlinks, and pre-send checklist into `EMAIL_TEMPLATES.md` (0 em/en dashes) and tracked in Git.
 * **Master Email Template Saved (`GEMINI.md` Section 5B)**: Built a research-backed, 6-second-scannable cold application template (~85-95 words) with high-signal subject line, 2 proof bullets (Deccorlook + VitalQ live metrics), direct call CTA, and short follow-up template (0 em/en dashes).
 * **Quadra (`https://quadra.in/career/`) Verified**: Found exact match `Software Developer` (`1-2 years`, Kochi, `.NET Core / ASP.NET Core`, `Angular v8+`, `ASP.NET MVC`, `MS SQL Server`, `Entity Framework`, apply to `hr@quadra.in`).
