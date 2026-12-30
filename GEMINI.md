@@ -212,7 +212,7 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 > Simple, respectful, high-reply universal template (~85 words, 6-second mobile scan, zero jargon, 0 em/en dashes, NO year count in subject/body so HR judges your work first while dates stay honest on the attached resume):
 > 1. **Clear Subject Line** (`Role (Stack) - Location | Name`).
 > 2. **Polite, direct opening** (`Dear Hiring Team,` + why you're applying + exact stack match).
-> 3. **2 plain-English proof bullets** (Deccorlook work + VitalQ live app with real numbers).
+> 3. **2 plain-English proof bullets** (VitalQ live app FIRST as the main selling point, then Deccorlook production work).
 > 4. **Warm, direct call CTA** (`feel free to call me directly ... today or tomorrow`).
 > 5. **Clean signature** (clickable links when sent via Gmail `--md`).
 
@@ -224,8 +224,8 @@ Dear Hiring Team,
 I'm applying for the [Role Title] role at [Company Name]. My hands-on skills match what you need: [Matched Stack].
 
 Here is a quick look at my work:
-- .NET Developer at Deccorlook: Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
 - VitalQ (live project): Built and deployed a real-time .NET 8 & Angular 19 app on Azure (148 automated tests, 1,983.8 RPS, 0% server errors).
+- .NET Developer at Deccorlook: Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
 
 My resume is attached. If you'd like to talk, feel free to call me directly at +91 9061651957 today or tomorrow - or reply with a time that works for you.
 
@@ -253,6 +253,9 @@ Muhammed Aslam
 ## 6. Changelog & Synchronization History
 
 ### 2026-12-30 — Master Job Application Email Template & Quadra Career Review
+### 2026-12-30 — VitalQ Led First in Master Email Template
+* **Email Template Reordered (`EMAIL_TEMPLATES.md`, `GEMINI.md` Section 5B)**: Moved **VitalQ** (live Azure app, `148` automated tests, `1,983.8 RPS`, `0%` server errors) to bullet #1 ahead of **Deccorlook** so the strongest verifiable differentiator is seen first, matching the Master Resume order (0 em/en dashes).
+
 ### 2026-12-30 — Universal No-Years Master Email Template & Workspace Rules
 * **Universal Email Template Updated (`EMAIL_TEMPLATES.md`, `GEMINI.md` Section 5B)**: Removed year count from the subject line and Deccorlook bullet so one single template works cleanly across all experience ranges (1-5+ yrs) while keeping dates honest on the attached resume; preserved warm `feel free to call` CTA (0 em/en dashes).
 * **Rules 4 & 8 Locked (`GEMINI.md`)**: Reinforced strict rule to never commit/push `Resume/` (only public Master PDF in `assets/docs/`) and always fork tailored resumes fresh from `Resume/Master/Muhammed_Aslam_Resume.html` preserving exact Master bullet order.
