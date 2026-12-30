@@ -198,6 +198,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-30 — Deccorlook Role Title Update (`.NET Developer`)
+* **Experience Title Alignment**: Updated `Deccorlook` (`May 2025 - Present`) role title from `Software Developer` to **`.NET Developer`** across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
+* **PDF Compiled & Verified**: Recompiled Master PDF via headless Chrome (`114,676 bytes`), strictly **1 single page**, **0 em/en dashes**, SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`, and validated `node --check assets/js/main.js`.
+
 ### 2026-12-30 — Portfolio UI/UX Fixes & Deccorlook Role Title (`Software Developer`)
 * **Portfolio UI/UX Polish (`index.html`, `assets/css/style.css`, `assets/js/main.js`)**:
   * Fixed Hero CTA button wrapping with `sm:flex-wrap` + `whitespace-nowrap` so every CTA stays single-line on desktop.

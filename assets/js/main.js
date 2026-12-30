@@ -301,7 +301,7 @@ function initRecruiterTerminal() {
   * Capabilities: Document collections, compound indexing, aggregation pipelines, and polyglot persistence alongside SQL Server.`,
 
     experience: `<span class="text-amber-400 font-bold">Experience History:</span>
-  1. Software Developer at Deccorlook (May 2025 - Present)
+  1. .NET Developer at Deccorlook (May 2025 - Present)
      - Architected inventory management (.NET Core, Angular, SQL Server) with transactional stock checks, composite indexes, and role-gated APIs.
      - Modernized corporate web apps with lazy loading, asset optimization, and Core Web Vitals (+35% engagement).
   2. BCA (Bachelor of Computer Applications) at Ilahia College of Arts & Science (2022 - 2025)`,
