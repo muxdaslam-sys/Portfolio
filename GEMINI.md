@@ -198,6 +198,10 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ## 6. Changelog & Synchronization History
 
+### 2026-12-30 — Portfolio Hero CTA & JobNest Bullet Prioritization
+* **Hero Resume CTA (`index.html`)**: Added a direct `Download Resume` button in the Hero Primary CTAs alongside `Explore 3 Flagship Projects` and `Why Hire Me`.
+* **JobNest Bullet Reorder (`index.html`)**: Prioritized `Cloud CI/CD Workflow` (GitHub Actions + Azure App Service) to Bullet #2 directly below `Interactive Recruiter ATS`.
+
 ### 2026-12-30 — VitalQ Resume Bullet Reorder for Higher First-Glance Impact
 * **Reordered VitalQ Bullets**: Moved the `148` automated tests + `k6` stress benchmark (`500` VUs, `1,983.8` RPS, `1.95ms` p95, `0%` `5xx`) bullet from #6 up to #3 in `Resume/Master/Muhammed_Aslam_Resume.html` and `Muhammed_Aslam_Resume_ATS.md`, followed by Bicep IaC/CD (#4), DevSecOps/IDOR (#5), and CTAS clinical engine (#6).
 * **PDF Compiled & Synced**: Compiled via headless Chrome (`114,884 bytes`, **1 single page**, **0 em/en dashes**) and SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
