@@ -4,9 +4,9 @@ Simple, polite, high-reply email templates (~85 words, 6-second mobile scan, 0 e
 
 ---
 
-## 1. Master Job Application Email (Cold / Direct HR)
+## 1. Master Job Application Email (Universal - Works for Any Role / Experience Range)
 
-**Subject:** `[Role Title] ([Core Stack]) - 1.5+ Yrs, [Location] | Muhammed Aslam`
+**Subject:** `[Role Title] ([Core Stack]) - [Location] | Muhammed Aslam`
 
 ```text
 Dear Hiring Team,
@@ -14,7 +14,7 @@ Dear Hiring Team,
 I'm applying for the [Role Title] role at [Company Name]. My hands-on skills match what you need: [Matched Stack].
 
 Here is a quick look at my work:
-- .NET Developer at Deccorlook (1.5+ yrs): Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
+- .NET Developer at Deccorlook: Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
 - VitalQ (live project): Built and deployed a real-time .NET 8 & Angular 19 app on Azure (148 automated tests, 1,983.8 RPS, 0% server errors).
 
 My resume is attached. If you'd like to talk, feel free to call me directly at +91 9061651957 today or tomorrow - or reply with a time that works for you.
@@ -62,7 +62,7 @@ Muhammed Aslam
 
 ## 4. Why This Structure Works
 
-1. **Clear Subject Line:** Answers HR's 4 filter questions (`Role + Stack + Experience + Location`) before opening.
+1. **Clear Subject Line:** Answers HR's core filters (`Role + Stack + Location + Name`) without self-filtering on years before they open your mail.
 2. **Short & Simple:** ~85 words fits on one phone screen with zero filler.
 3. **Real Proof Over Claims:** Shows verifiable work (`Deccorlook` + live `VitalQ` metrics) instead of generic adjectives.
-4. **Effortless Call CTA:** Gives a direct phone number and a simple time window (`today or tomorrow`).
+4. **Warm, Effortless Call CTA:** Gives a direct phone number with a polite, low-pressure window (`feel free to call me ... today or tomorrow`).

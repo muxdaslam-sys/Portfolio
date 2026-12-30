@@ -107,8 +107,9 @@ The portfolio at [`index.html`](file:///d:/Projects/Portfolio/index.html) is bui
 * To guarantee 100% ATS parser compatibility and prevent rendering corruption across different platforms, **NO em dashes (`—`) or en dashes (`–`) are allowed anywhere in the resume or ATS documents**.
 * Always use a standard keyboard hyphen (`-`) surrounded by spaces or clean parentheses.
 
-### Rule 4: Resume Privacy & Git Isolation
-* The `Resume/` folder is listed in `.gitignore` to protect internal drafts, master templates, and private company-tailored resumes from public exposure.
+### Rule 4: Resume Privacy & Git Isolation (Never Push Tailored Resumes to GitHub)
+* **Strict invariant**: **NEVER commit, force-add (`git add -f`), or push any tailored resume or draft under `Resume/` (including `Resume/Tailored/`) to GitHub.**
+* The entire `Resume/` folder is listed in `.gitignore` to protect internal drafts, master templates, and private company-tailored resumes from public exposure.
 * The public download copy at `assets/docs/Muhammed_Aslam_Resume.pdf` is explicitly tracked in Git and must always remain byte-for-byte synced with `Resume/Master/Muhammed_Aslam_Resume.pdf`.
 
 ### Rule 5: Headless Chrome PDF Rendering Standard
@@ -132,6 +133,11 @@ The portfolio at [`index.html`](file:///d:/Projects/Portfolio/index.html) is bui
 * The Professional Summary at the top of the resume must ALWAYS be strictly **2 lines** (no more, no less).
 * It must be concise, executive, and high-impact, focusing on core stack (.NET 8, Angular 19, Azure Cloud, C#) and full-lifecycle SDLC ownership without redundant test numbers or filler words.
 * Keeping the summary strictly at 2 lines preserves vital vertical space for deep technical project engineering bullets and maintains optical page balance.
+
+### Rule 8: Always Fork Tailored Resumes Directly from Latest Master Copy
+* **Strict invariant**: Every tailored resume must ALWAYS be copied fresh from the **latest `Resume/Master/Muhammed_Aslam_Resume.html`** (never patched from an older tailored folder).
+* Preserve the exact **Master bullet order, verified metrics, and content** (including VitalQ testing/k6 at bullet #3).
+* Only apply light, truthful tailoring tweaks: **header role title**, **2-line summary**, and **skills keyword emphasis** matching the target JD.
 
 ---
 
@@ -201,16 +207,16 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 
 ---
 
-## 5B. Master Job Application Email Template (Reusable - 10/10 Simple Version)
+## 5B. Master Job Application Email Template (Universal - All Experience Ranges)
 
-> Simple, respectful, high-reply structure (~85 words, 6-second mobile scan, zero jargon, 0 em/en dashes):
-> 1. **Clear Subject Line** (`Role (Stack) - Years, Location | Name`).
+> Simple, respectful, high-reply universal template (~85 words, 6-second mobile scan, zero jargon, 0 em/en dashes, NO year count in subject/body so HR judges your work first while dates stay honest on the attached resume):
+> 1. **Clear Subject Line** (`Role (Stack) - Location | Name`).
 > 2. **Polite, direct opening** (`Dear Hiring Team,` + why you're applying + exact stack match).
 > 3. **2 plain-English proof bullets** (Deccorlook work + VitalQ live app with real numbers).
-> 4. **Simple, direct call CTA** (specific time window + direct phone number).
+> 4. **Warm, direct call CTA** (`feel free to call me directly ... today or tomorrow`).
 > 5. **Clean signature** (clickable links when sent via Gmail `--md`).
 
-**Subject:** `[Role Title] ([Core Stack]) - 1.5+ Yrs, [Location] | Muhammed Aslam`
+**Subject:** `[Role Title] ([Core Stack]) - [Location] | Muhammed Aslam`
 
 ```text
 Dear Hiring Team,
@@ -218,7 +224,7 @@ Dear Hiring Team,
 I'm applying for the [Role Title] role at [Company Name]. My hands-on skills match what you need: [Matched Stack].
 
 Here is a quick look at my work:
-- .NET Developer at Deccorlook (1.5+ yrs): Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
+- .NET Developer at Deccorlook: Built and maintained [Company-Matched Work, e.g., ASP.NET Core APIs, Angular screens, and SQL Server queries], making inventory updates accurate and lookups faster.
 - VitalQ (live project): Built and deployed a real-time .NET 8 & Angular 19 app on Azure (148 automated tests, 1,983.8 RPS, 0% server errors).
 
 My resume is attached. If you'd like to talk, feel free to call me directly at +91 9061651957 today or tomorrow - or reply with a time that works for you.
@@ -247,6 +253,9 @@ Muhammed Aslam
 ## 6. Changelog & Synchronization History
 
 ### 2026-12-30 — Master Job Application Email Template & Quadra Career Review
+### 2026-12-30 — Universal No-Years Master Email Template & Workspace Rules
+* **Universal Email Template Updated (`EMAIL_TEMPLATES.md`, `GEMINI.md` Section 5B)**: Removed year count from the subject line and Deccorlook bullet so one single template works cleanly across all experience ranges (1-5+ yrs) while keeping dates honest on the attached resume; preserved warm `feel free to call` CTA (0 em/en dashes).
+* **Rules 4 & 8 Locked (`GEMINI.md`)**: Reinforced strict rule to never commit/push `Resume/` (only public Master PDF in `assets/docs/`) and always fork tailored resumes fresh from `Resume/Master/Muhammed_Aslam_Resume.html` preserving exact Master bullet order.
 * **Quadra Gmail Draft Created (`r8824608753162129258`)**: Refreshed `Resume/Tailored/QisSoftware/` (`114,483 bytes`, **1 page**, **0 dashes**, VitalQ `v1.7.0` / `148` tests + `.NET Developer`), and saved a Markdown-formatted Gmail draft to `hr@quadra.in` with clickable links and the PDF attached.
 * **Master Email Templates Published (`EMAIL_TEMPLATES.md`)**: Extracted reusable 10/10 simple-language Master application email template, 4-5 day follow-up template, hyperlinks, and pre-send checklist into `EMAIL_TEMPLATES.md` (0 em/en dashes) and tracked in Git.
 * **Master Email Template Saved (`GEMINI.md` Section 5B)**: Built a research-backed, 6-second-scannable cold application template (~85-95 words) with high-signal subject line, 2 proof bullets (Deccorlook + VitalQ live metrics), direct call CTA, and short follow-up template (0 em/en dashes).
