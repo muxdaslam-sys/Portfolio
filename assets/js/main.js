@@ -260,19 +260,19 @@ function initRecruiterTerminal() {
   * Preferred Locations   : Remote, Hybrid, or On-Site Relocation`,
 
     match: `<span class="text-cyan-400 font-bold">Candidate Compatibility Check:</span>
-  * .NET / C# Web APIs   : 100% Match (VitalQ v1.1.1 1:1 Architecture, 76 Backend xUnit/Integration Tests)
-  * Angular & Signals    : 100% Match (60fps OnPush, 28 Jasmine Unit Tests & 7 Playwright E2E Journeys)
+  * .NET / C# Web APIs   : 100% Match (VitalQ v1.7.0 1:1 Architecture, 102 Backend xUnit & SQL 2022 Integration Tests)
+  * Angular & Signals    : 100% Match (60fps OnPush, 39 Jasmine Unit Tests & 7 Playwright E2E Journeys)
   * Real-Time SignalR    : 100% Match (10,000+ concurrent WebSockets, Redis backplane, 30-worker race 0 collisions)
   * SQL Server Indexing  : 100% Match (23 Filtered B-Trees, <0.5ms seeks, idempotent EF Core migrations)
   * Azure & DevSecOps    : 100% Match (Azure Bicep IaC, Container Apps, Blue/Green Rollback, CodeQL SAST & Trivy)`,
 
-    vitalq: `<span class="text-emerald-400 font-bold">VitalQ v1.1.1 Architecture (100% SDLC Complete):</span>
+    vitalq: `<span class="text-emerald-400 font-bold">VitalQ v1.7.0 Architecture (100% SDLC Complete):</span>
   * Cloud & IaC: Azure Bicep (7 modules), Azure Container Apps (ACA), Serverless Azure SQL, Key Vault, App Insights
   * Containers & CD: Multi-stage Docker (.NET 8 Chiseled + Nginx Alpine), Blue/Green revisions with auto-rollback
-  * DevSecOps Gates: GitHub CodeQL SAST, Gitleaks secret scanning, Aquasec Trivy CVE scanner, Coverlet coverage gate
+  * DevSecOps & Hardening: CodeQL SAST, Gitleaks, Trivy CVE, IDOR & single-device session guards, Coverlet gate
   * Distributed Cache: L1 Memory + L2 Redis (ca-vitalq-redis) + SignalR Backplane + 4 Azure Monitor Metric Alerts
   * Stack: Angular 19 (Signals & OnPush), .NET 8 Web API, SignalR, EF Core 8 (Idempotent Migrations)
-  * Testing: 111 Automated Tests (76 Backend xUnit/WebApplicationFactory + 28 Jasmine + 7 Playwright E2E | 100% Pass)
+  * Testing & k6: 148 Automated Tests (102 xUnit + SQL Server 2022 + 39 Jasmine + 7 Playwright E2E) & k6 (500 VUs, 1,983.8 RPS, 0% 5xx)
   * Live URL: <a href="https://ca-vitalq-web.politeisland-88851c55.centralindia.azurecontainerapps.io" target="_blank" class="text-cyan-400 underline">ca-vitalq-web.azurecontainerapps.io</a>
   * Repo: <a href="https://github.com/muxdaslam-sys/VitalQ" target="_blank" class="text-cyan-400 underline">github.com/muxdaslam-sys/VitalQ</a>`,
 
@@ -294,14 +294,14 @@ function initRecruiterTerminal() {
   * Real-Time: SignalR WebSockets, Redis Distributed Sync, Event-Driven Architecture
   * Database & NoSQL: Microsoft SQL Server, Azure SQL Serverless, Filtered B-Tree Indexes, MongoDB
   * Cloud & DevSecOps: Azure Bicep (IaC), Container Apps, Docker, CodeQL SAST, Trivy, Gitleaks, Key Vault, App Insights
-  * Automated Testing: 111 Full-Stack Tests (xUnit, WebApplicationFactory, Jasmine, Playwright E2E)`,
+  * Automated Testing: 148 Full-Stack Tests (xUnit, SQL Server 2022, Jasmine, Playwright E2E) + k6 Load/Stress`,
 
     mongodb: `<span class="text-emerald-400 font-bold">MongoDB Persistence:</span>
   * Driver: C# MongoDB.Driver & BSON Object Serialization
   * Capabilities: Document collections, compound indexing, aggregation pipelines, and polyglot persistence alongside SQL Server.`,
 
     experience: `<span class="text-amber-400 font-bold">Experience History:</span>
-  1. Web Developer at Deccorlook (May 2025 - Present)
+  1. Software Engineer at Deccorlook (May 2025 - Present)
      - Architected inventory management (.NET Core, Angular, SQL Server) with transactional stock checks, composite indexes, and role-gated APIs.
      - Modernized corporate web apps with lazy loading, asset optimization, and Core Web Vitals (+35% engagement).
   2. BCA (Bachelor of Computer Applications) at Ilahia College of Arts & Science (2022 - 2025)`,

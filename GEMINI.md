@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-12-18  
+> **Last Updated**: 2026-12-30  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -9,7 +9,7 @@
 > **Tailored Resumes Location**: `Resume/Tailored/` (Private, gitignored)  
 > **Public Downloadable Resume**: `assets/docs/Muhammed_Aslam_Resume.pdf` (Tracked in Git, SHA-256 byte-synced with Master)  
 > **Resume Constraints**: Strictly **1 Single Page** | Strictly **0 Em/En Dashes** (`—`, `–`) | Strictly **2-Line Summary** | Strictly **100% Truthful & Verifiable**  
-> **Flagship Project 1 (VitalQ v1.1.1)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **111/111 Automated Tests (76 Backend + 28 Jasmine + 7 Playwright E2E)**  
+> **Flagship Project 1 (VitalQ v1.7.0)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **148/148 Automated Tests (102 Backend + 39 Jasmine + 7 Playwright E2E) & k6 Benchmarks (500 VUs, 1,983.8 RPS, 0% 5xx)**  
 > **Flagship Project 2 (JobNest)**: Live on Microsoft Azure App Service, ASP.NET MVC 5, Entity Framework 6, Automated CI/CD  
 > **Flagship Project 3 (CozaStore)**: Full-Stack E-Commerce & Retail ERP, ASP.NET Web Forms, ADO.NET, MSBuild CI  
 
@@ -197,6 +197,11 @@ When applying for specific roles (e.g., Fintech, Healthcare, Cloud/DevOps, Enter
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2026-12-30 — VitalQ v1.7.0 Sync (148 Tests, k6 Stress, SQL 2022) & Deccorlook Title Update
+* **Ecosystem-Wide VitalQ `v1.7.0` Upgrade**: Synced Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `4e933c3`) from `v1.1.1` (`111` tests) to **`v1.7.0`**: **148 Automated Tests** (`102` Backend xUnit + real SQL Server 2022 integration + `39` Angular Jasmine + `7` Playwright E2E), **`k6` Load/Spike/Stress/SignalR benchmarks** (`500` peak VUs, `1,983.8` RPS, `1.95ms` p95, `0%` `5xx` across `267,608` requests), and IDOR / single-device session hardening.
+* **Role Title Alignment**: Updated `Deccorlook` (`May 2025 - Present`) title from `Web Developer` to **`Software Engineer`** across `index.html`, `assets/js/main.js`, `Resume/Master/Muhammed_Aslam_Resume.html`, and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
+* **Option 1 Resume Fit & Verification**: Preserved all 4 JobNest bullets intact, narrowed `.skills-label` (`145px` -> `138px`) to fit `k6` cleanly on 1 line, recompiled Master PDF via headless Chrome (`114,862 bytes`, **1 single page**, **0 em/en dashes**, visually verified all 6 skill rows single-line), SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`, and validated `node --check assets/js/main.js`.
 
 ### 2026-12-18 — VitalQ v1.1.1 Release Sync (111 Automated Tests)
 * **Ecosystem-Wide v1.1.1 Upgrade**: Updated Portfolio (`index.html`, `assets/js/main.js`), Master Resume (`Resume/Master/Muhammed_Aslam_Resume.html`, `Muhammed_Aslam_Resume_ATS.md`), and GitHub Profile README (`muxdaslam-sys/muxdaslam-sys`, `5c6ecdb`) from `v1.1.0` (`109` tests) to **`v1.1.1`** (**111 Automated Tests**: 76 Backend xUnit + 28 Angular Jasmine + 7 Playwright E2E).
