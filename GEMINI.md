@@ -1,6 +1,6 @@
 # Portfolio & Master Resume Ecosystem — System Architecture & Context Memory
 
-> **Last Updated**: 2026-12-30  
+> **Last Updated**: 2027-01-02  
 > **Repository Root**: `d:\Projects\Portfolio`  
 > **Primary Technologies**: Semantic HTML5, Tailwind CSS, Vanilla ES6+ JavaScript, Node.js Toolchain  
 > **Portfolio Deployment**: GitHub Pages (`https://muxdaslam-sys.github.io/Portfolio/`)  
@@ -12,6 +12,17 @@
 > **Flagship Project 1 (VitalQ v1.7.0)**: Live on Azure Container Apps (`ca-vitalq-web`), Azure Bicep IaC (7 modules), Serverless Azure SQL, Redis Cache, Key Vault, App Insights, CodeQL/Trivy | **148/148 Automated Tests (102 Backend + 39 Jasmine + 7 Playwright E2E) & k6 Benchmarks (500 VUs, 1,983.8 RPS, 0% 5xx)**  
 > **Flagship Project 2 (JobNest)**: Live on Microsoft Azure App Service, ASP.NET MVC 5, Entity Framework 6, Automated CI/CD  
 > **Flagship Project 3 (CozaStore)**: Full-Stack E-Commerce & Retail ERP, ASP.NET Web Forms, ADO.NET, MSBuild CI  
+
+---
+
+## 🚨 MANDATORY INVARIANT RULE: EXPLAIN FIRST & WAIT FOR USER APPROVAL
+
+> [!IMPORTANT]
+> **CRITICAL WORKSPACE MANDATE — ALWAYS ASK BEFORE ACTING:**  
+> **Before editing any file, running commands, changing settings, committing, or pushing to GitHub, ALWAYS:**
+> 1. Explain clearly **in simple, easy-to-understand language** what you plan to do and why.
+> 2. **WAIT for the user's explicit approval** (e.g., "go", "yes", "approved") before making the change.
+> 3. Keep `GEMINI.md` tracked on GitHub (containing the Master Email Template in Section 5B), and **never** copy private personal data from `Private/` (CTC, DOB, salary expectations, passwords, tokens) into `GEMINI.md` or any tracked file.
 
 ---
 
@@ -46,7 +57,8 @@
 | **Interview Master Guide** | [`Resume/Master/VitalQ_Complete_Interview_Master_Guide.html`](file:///d:/Projects/Portfolio/Resume/Master/VitalQ_Complete_Interview_Master_Guide.html) | Comprehensive technical deep dive and interview preparation guide for the VitalQ architecture. |
 | **Tailored Resumes** | [`Resume/Tailored/`](file:///d:/Projects/Portfolio/Resume/Tailored/) | Directory for company-specific, keyword-tailored resume variations. Strictly gitignored. |
 | **Public Resume Download** | [`assets/docs/Muhammed_Aslam_Resume.pdf`](file:///d:/Projects/Portfolio/assets/docs/Muhammed_Aslam_Resume.pdf) | Git-tracked public downloadable PDF linked to portfolio download buttons. |
-| **Email Templates** | [`EMAIL_TEMPLATES.md`](file:///d:/Projects/Portfolio/EMAIL_TEMPLATES.md) | Reusable 10/10 simple-language Master job application email template, 4-5 day follow-up template, and pre-send checklist. |
+| **Email Templates** | [`EMAIL_TEMPLATES.md`](file:///d:/Projects/Portfolio/EMAIL_TEMPLATES.md) | Reusable simple-language Master job application email template, 4-5 day follow-up template, and pre-send checklist. **Local-only, gitignored.** (Master template also kept in Section 5B below.) |
+| **Private Profile** | [`Private/MUHAMMED_ASLAM_PROFILE.md`](file:///d:/Projects/Portfolio/Private/MUHAMMED_ASLAM_PROFILE.md) | Local-only candidate profile and job-search notes (CTC, preferences, Naukri setup, application log). **Strictly gitignored; never push to GitHub.** |
 
 ---
 
@@ -138,6 +150,26 @@ The portfolio at [`index.html`](file:///d:/Projects/Portfolio/index.html) is bui
 * **Strict invariant**: Every tailored resume must ALWAYS be copied fresh from the **latest `Resume/Master/Muhammed_Aslam_Resume.html`** (never patched from an older tailored folder).
 * Preserve the exact **Master bullet order, verified metrics, and content** (including VitalQ testing/k6 at bullet #3).
 * Only apply light, truthful tailoring tweaks: **header role title**, **2-line summary**, and **skills keyword emphasis** matching the target JD.
+
+### Rule 9: "Find Me Jobs" Standard Search & Reporting Rule
+Whenever the user asks **"find me jobs"** (or similar), follow this standard read-only workflow:
+1. **Strictly Read-Only**: Never click Apply or modify any profile/account setting without explicit user approval.
+2. **Core Stack Match**: `C#`, `.NET Core / .NET 8`, `ASP.NET Core Web API`, `ASP.NET MVC 5`, `EF Core / EF6`, `Angular`, `TypeScript`, `RxJS`, `SignalR`, `SQL Server`, `Azure`, `Docker`, `Redis`, `GitHub Actions`, `CI/CD`, `Playwright`, `xUnit`, `Jasmine`, `k6`.
+3. **Locations & Mode**: **India Fully Remote** (WFH) + **Kochi / Infopark / Ernakulam** (WFO, Hybrid, or Remote).
+4. **Freshness**: **Posted in the last 20 days** (sorted newest first).
+5. **Job Type**: **STRICTLY Permanent / Full-Time ONLY** (verify `Employment Type: Full Time, Permanent` inside the job page; **zero** contract, contractual, C2H / contract-to-hire, temporary, freelance, or vague staffing/consultancy postings).
+6. **Shift Filter**: **Day shift ONLY (or shifts ending by 10-11 PM IST max)**. **Skip** night shifts, US-aligned overnight shifts, graveyard shifts, and rotational night shifts (verify inside the JD body).
+7. **Two-Tier Experience Grouping**:
+   * **Tier 1 - Best Odds (`0-4 yrs`)** (high shortlist probability)
+   * **Tier 2 - Stretch / Doable JD (`4-6 yrs`+)** (include only when the JD stack clearly matches what Muhammed Aslam can build)
+   * **Skip**: `7-8+ yrs` Principal/Architect/Manager roles, pure Java/Python/PHP/React-only stacks, and unrelated roles.
+8. **Smart Report Checks**:
+   * **Apply Method Label**: Tag each role as **`Naukri Apply` (use Master Resume)** or **`Company Site / Email` (use Tailored PDF + Master Email Template)**.
+   * **Match % + Missing Skills Note**: Highlight key gaps (e.g., `Azure DevOps`, `AWS`, `Kubernetes`, `React`, `PostgreSQL`) before applying.
+   * **Private Deduplication & Salary Check**: Cross-check local-only `Private/MUHAMMED_ASLAM_PROFILE.md` to skip already-applied companies and check target salary privately *(never copy CTC/salary numbers into `GEMINI.md`)*.
+   * **Top 3 "Apply First Today"**: Spotlight the 3 highest-ROI fresh matches first.
+   * **Red-Flag Filter**: Flag/skip bond roles, preference restrictions, vague consultancy spam, or roles clearly below target salary.
+   * **Clean Table Format**: `Role | Company | Location/Mode | Exp | Salary | Posted | Match / Gaps | Apply Type | Link`.
 
 ---
 
@@ -251,6 +283,15 @@ Muhammed Aslam
 ---
 
 ## 6. Changelog & Synchronization History
+
+### 2027-01-02 — Master Resume Section Order (`Experience` Above `Projects`)
+* **Recruiter-First Section Order**: Moved **Professional Experience** (`.NET Developer - Deccorlook | May 2025 - Present`) directly beneath **Technical Skills** and above **Technical Projects** (`VitalQ v1.7.0`, `JobNest`) in `Resume/Master/Muhammed_Aslam_Resume.html` and `Resume/Master/Muhammed_Aslam_Resume_ATS.md`.
+* **PDF Compiled & Verified**: Rendered via headless Chrome (`114,717 bytes`, **1 single page**, **0 em/en dashes**, visually verified balanced 1-page layout) and SHA-256 byte-synced to `assets/docs/Muhammed_Aslam_Resume.pdf`.
+
+### 2026-12-31 — Approval-First Rule, Find-Me-Jobs Rule & Local-Only Privacy Hardening
+* **Find-Me-Jobs Standard Rule Added (`GEMINI.md` Rule 9)**: Standardized read-only job discovery workflow (Kochi + India Remote, <=20 days, strictly `Full Time, Permanent` ONLY - zero contract/C2H/temp/freelance/staffing spam, **day shift or ending by 10-11 PM IST max - no night shifts**, Tier 1 `0-4 yrs` / Tier 2 Stretch `4-6 yrs`, Apply Method label, Match/Gap notes, private dedup via `Private/MUHAMMED_ASLAM_PROFILE.md`, Top 3 spotlight, red-flag filter, clean table format).
+* **Approval-First Rule Added (`GEMINI.md`)**: Added mandatory rule to always explain planned actions in simple language first and wait for explicit user approval before editing files, running commands, changing settings, committing, or pushing.
+* **Privacy & `.gitignore` Hardening (`.gitignore`, `Private/`)**: Kept `GEMINI.md` tracked on GitHub (preserving Section 5B Master Email Template). Added `Private/`, `EMAIL_TEMPLATES.md`, `.env`, `.env.*`, `*.local`, `*.local.md`, `*.key`, and `*.pem` to `.gitignore`, untracked `EMAIL_TEMPLATES.md` locally via `git rm --cached`, and created local-only `Private/MUHAMMED_ASLAM_PROFILE.md` (0 em/en dashes, strictly never pushed).
 
 ### 2026-12-30 — Master Job Application Email Template & Quadra Career Review
 ### 2026-12-30 — VitalQ Led First in Master Email Template
